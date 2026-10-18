@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>1/19 抵達成田 → 新宿 · 尾瀬岩鞍 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',-apple-system,'PingFang TC',sans-serif;background:#F0F4F8;color:#0F172A;font-size:16px;line-height:1.6;min-height:100vh}
+a{text-decoration:none;color:inherit}
+
+/* NAV */
+.nav{background:#fff;border-bottom:1px solid #E2E8F0;position:sticky;top:0;z-index:100;padding:0 20px}
+.nav-inner{max-width:960px;margin:0 auto;display:flex;align-items:center;height:52px;gap:6px;overflow-x:auto;scrollbar-width:none}
+.nav-inner::-webkit-scrollbar{display:none}
+.nav-logo{font-size:15px;font-weight:700;color:#0F172A;flex-shrink:0;margin-right:4px}
+.nav-dot{color:#CBD5E1;flex-shrink:0}
+.nav-pill{flex-shrink:0;padding:5px 12px;border-radius:99px;font-size:13px;font-weight:500;color:#64748B;transition:all 150ms}
+.nav-pill:hover{background:#F1F5F9}
+.nav-pill.active{background:#0EA5E9;color:#fff}
+
+/* HERO */
+.hero{background:linear-gradient(135deg,#0c4a6e 0%,#0369a1 100%);color:#fff;padding:36px 20px 32px}
+.hero-inner{max-width:960px;margin:0 auto}
+.day-badge{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;background:rgba(255,255,255,.15);padding:4px 10px;border-radius:99px;margin-bottom:10px}
+.hero-title{font-size:28px;font-weight:700;line-height:1.25;margin-bottom:8px}
+.hero-sub{font-size:14px;color:rgba(255,255,255,.8)}
+
+/* CONTENT */
+.content{max-width:960px;margin:0 auto;padding:20px 16px 60px}
+.sec-label{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#94A3B8;margin:24px 0 12px 2px}
+.alert-w{background:#FFF7ED;border:1px solid #FED7AA;border-radius:14px;padding:14px 16px;margin-bottom:12px;font-size:14px;color:#78350F;line-height:1.5}
+.alert-w strong{display:block;color:#C2410C;font-weight:600;margin-bottom:3px}
+.alert-i{background:#F0F9FF;border:1px solid #BAE6FD;border-radius:14px;padding:14px 16px;margin-bottom:12px;font-size:14px;color:#0C4A6E;line-height:1.5}
+.alert-i strong{display:block;color:#0369A1;font-weight:600;margin-bottom:3px}
+
+/* TIMELINE */
+.tl{position:relative;padding-left:72px}
+.tl::before{content:'';position:absolute;left:54px;top:8px;bottom:8px;width:2px;background:#BAE6FD}
+.tl-item{position:relative;padding-bottom:16px}
+.tl-time{position:absolute;left:-72px;top:14px;width:50px;text-align:right;font-size:13px;font-weight:600;color:#0369A1}
+.tl-dot{position:absolute;left:-23px;top:18px;width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid #0EA5E9}
+.tl-dot.key{background:#0EA5E9}
+.tl-card{background:#fff;border:1px solid #E2E8F0;border-radius:14px;padding:12px 14px}
+.tl-title{font-size:15px;font-weight:600;color:#0F172A}
+.tl-sub{font-size:13px;color:#64748B;margin-top:2px}
+.tl-est{font-size:12px;color:#94A3B8;margin-top:4px}
+.tl-wait{display:inline-block;font-size:11px;font-weight:600;color:#C2410C;background:#FFF7ED;border:1px solid #FED7AA;padding:1px 7px;border-radius:99px;margin-top:6px}
+
+/* CHECKLIST */
+.check-list{background:#fff;border-radius:16px;border:1px solid #E2E8F0;overflow:hidden}
+.check-list input[type=checkbox]{display:none}
+.check-list label{display:flex;align-items:flex-start;gap:12px;padding:12px 16px;border-bottom:1px solid #F1F5F9;cursor:pointer;font-size:14px;color:#334155;transition:background 100ms}
+.check-list label:last-child{border-bottom:none}
+.check-list label:hover{background:#F8FAFC}
+.check-list label::before{content:'';width:20px;min-width:20px;height:20px;border:2px solid #E2E8F0;border-radius:6px;margin-top:1px;transition:all 150ms;flex-shrink:0}
+.check-list input:checked+label{color:#94A3B8;text-decoration:line-through}
+.check-list input:checked+label::before{background:#0EA5E9;border-color:#0EA5E9;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 12 12' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M2 6l3 3 5-5' stroke='white' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-size:12px;background-repeat:no-repeat;background-position:center}
+
+/* BOTTOM NAV */
+.bnav{max-width:960px;margin:24px auto 0;display:flex;justify-content:space-between;gap:10px}
+.bnav a{flex:1;padding:12px 14px;border-radius:12px;background:#fff;border:1px solid #E2E8F0;font-size:13px;font-weight:500;color:#475569}
+.bnav a.next{background:#0EA5E9;border-color:#0EA5E9;color:#fff;text-align:right}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="../../index.html" class="nav-pill" style="flex-shrink:0;padding:4px 10px;font-size:14px">🏠</a><span style="color:#CBD5E1;flex-shrink:0;padding:0 2px">·</span><span class="nav-logo">⛷️ 尾瀬岩鞍</span>
+    <span class="nav-dot">·</span>
+    <a href="index.html" class="nav-pill">總覽</a>
+    <a href="day01-0119.html" class="nav-pill active">1/19</a>
+    <a href="day02-0120.html" class="nav-pill">1/20–22</a>
+    <a href="day03-0123.html" class="nav-pill">1/23</a>
+    <a href="day04-0124.html" class="nav-pill">1/24</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="day-badge">Day 1 · 1/19（二）</div>
+    <div class="hero-title">抵達成田 → 新宿</div>
+    <div class="hero-sub">NZ4932 落地成田 T2 · Skyliner 進市區 · 住 Shinjuku Washington Hotel</div>
+  </div>
+</div>
+
+<div class="content">
+
+  <div class="alert-w">
+    <strong>落地時間與末班車需確認</strong>
+    NZ4932 預計 19:30 落地，實際時間待確認。Skyliner 成田末班車約 22:30–23:00（來源不一）。若趕不上末班車，需另外安排交通。
+  </div>
+
+  <div class="sec-label">時間軸</div>
+  <div class="tl">
+
+    <div class="tl-item">
+      <span class="tl-time">19:30</span>
+      <span class="tl-dot key"></span>
+      <div class="tl-card">
+        <div class="tl-title">落地成田 T2</div>
+        <div class="tl-sub">NZ4932（紐西蘭航空，長榮營運）</div>
+        <span class="tl-wait">實際落地時間待確認</span>
+      </div>
+    </div>
+
+    <div class="tl-item">
+      <span class="tl-time">約 20:30</span>
+      <span class="tl-dot"></span>
+      <div class="tl-card">
+        <div class="tl-title">入境、提領行李</div>
+        <div class="tl-sub">時間為估計，依實際落地時間調整</div>
+      </div>
+    </div>
+
+    <div class="tl-item">
+      <span class="tl-time">約 21:00</span>
+      <span class="tl-dot"></span>
+      <div class="tl-card">
+        <div class="tl-title">搭 Skyliner 前往日暮里／上野</div>
+        <div class="tl-sub">成田 T2 → 日暮里約 36 分鐘</div>
+        <div class="tl-est">班次與末班車時間待確認</div>
+      </div>
+    </div>
+
+    <div class="tl-item">
+      <span class="tl-time">約 22:00</span>
+      <span class="tl-dot"></span>
+      <div class="tl-card">
+        <div class="tl-title">換乘地鐵前往新宿</div>
+        <div class="tl-sub">日暮里／上野 → 新宿</div>
+        <div class="tl-est">路線與時間待查</div>
+      </div>
+    </div>
+
+    <div class="tl-item">
+      <span class="tl-time">約 23:00</span>
+      <span class="tl-dot key"></span>
+      <div class="tl-card">
+        <div class="tl-title">入住 Shinjuku Washington Hotel - Main Building</div>
+        <div class="tl-sub">新宿一晚</div>
+        <div class="tl-est">入住時間與晚到登記待確認</div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="sec-label">出發前確認</div>
+  <div class="check-list">
+    <input type="checkbox" id="d1c1"><label for="d1c1">確認 NZ4932 實際落地時間</label>
+    <input type="checkbox" id="d1c2"><label for="d1c2">確認 Skyliner 成田末班車時間（22:30 或 23:00）</label>
+    <input type="checkbox" id="d1c3"><label for="d1c3">若趕不上末班車，預先規劃替代交通</label>
+    <input type="checkbox" id="d1c4"><label for="d1c4">確認 Shinjuku Washington 晚到入住的登記方式</label>
+  </div>
+
+  <div class="bnav">
+    <a href="index.html">← 總覽</a>
+    <a href="day02-0120.html" class="next">1/20–22 滑雪 →</a>
+  </div>
+
+</div>
+
+<script>
+document.querySelectorAll('input[type=checkbox]').forEach(function(cb){
+  var k = 'oze_d01_' + cb.id;
+  try {
+    if (localStorage.getItem(k)) cb.checked = true;
+    cb.addEventListener('change', function(){
+      if (cb.checked) localStorage.setItem(k, '1');
+      else localStorage.removeItem(k);
+    });
+  } catch (e) {}
+});
+</script>
+</body>
+</html>
