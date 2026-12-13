@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>北海道滑雪 2027 · 總覽</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',-apple-system,'PingFang TC',sans-serif;background:#F0F4F8;color:#0F172A;font-size:16px;line-height:1.6;min-height:100vh}
+a{text-decoration:none;color:inherit}
+
+/* NAV */
+.nav{background:#fff;border-bottom:1px solid #E2E8F0;position:sticky;top:0;z-index:100;padding:0 20px}
+.nav-inner{max-width:960px;margin:0 auto;display:flex;align-items:center;height:52px;gap:6px;overflow-x:auto;scrollbar-width:none}
+.nav-inner::-webkit-scrollbar{display:none}
+.nav-logo{font-size:15px;font-weight:700;color:#0F172A;flex-shrink:0;margin-right:4px}
+.nav-dot{color:#CBD5E1;flex-shrink:0}
+.nav-pill{flex-shrink:0;padding:5px 12px;border-radius:99px;font-size:13px;font-weight:500;color:#64748B;transition:all 150ms}
+.nav-pill:hover{background:#F1F5F9}
+.nav-pill.active{background:#7C3AED;color:#fff}
+
+/* HERO */
+.hero{background:linear-gradient(135deg,#2E1065 0%,#6D28D9 50%,#BE185D 100%);color:#fff;padding:40px 20px 36px}
+.hero-inner{max-width:960px;margin:0 auto}
+.hero-eyebrow{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#F9A8D4;margin-bottom:10px}
+.hero-title{font-size:32px;font-weight:700;line-height:1.2;margin-bottom:8px}
+.hero-sub{font-size:15px;color:rgba(255,255,255,.75);margin-bottom:24px}
+.countdown{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:14px;padding:16px 20px;display:flex;gap:24px;align-items:center}
+.countdown-item{text-align:center}
+.countdown-num{font-size:28px;font-weight:700;color:#fff;display:block;line-height:1}
+.countdown-label{font-size:11px;color:#F9A8D4;margin-top:2px}
+.countdown-divider{color:#6D28D9;font-size:20px}
+
+/* CONTENT */
+.content{max-width:960px;margin:0 auto;padding:20px 16px 60px}
+.sec-label{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#94A3B8;margin:24px 0 12px 2px}
+.alert-w{background:#FFF7ED;border:1px solid #FED7AA;border-radius:14px;padding:14px 16px;display:flex;gap:12px;margin-bottom:16px}
+.alert-icon{font-size:20px;flex-shrink:0;margin-top:1px}
+.alert-body strong{display:block;font-size:14px;font-weight:600;color:#C2410C;margin-bottom:3px}
+.alert-body p{font-size:13px;color:#78350F;line-height:1.5}
+
+/* DAY CARDS */
+.days-grid{display:flex;flex-direction:column;gap:10px}
+.day-card{background:#fff;border-radius:16px;border:1px solid #E2E8F0;overflow:hidden;display:flex;align-items:stretch;transition:transform 150ms,box-shadow 150ms}
+.day-card:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.1)}
+.day-card-accent{width:5px;flex-shrink:0}
+.day-card-body{flex:1;padding:13px 15px}
+.day-card-meta{display:flex;align-items:center;justify-content:space-between;margin-bottom:4px}
+.day-num{font-size:11px;font-weight:600;color:#94A3B8;text-transform:uppercase;letter-spacing:.06em}
+.day-date-badge{font-size:11px;font-weight:500;color:#64748B;background:#F8FAFC;border:1px solid #E2E8F0;padding:2px 8px;border-radius:99px}
+.day-card-title{font-size:14px;font-weight:600;color:#0F172A;margin-bottom:5px}
+.day-card-tags{display:flex;gap:5px;flex-wrap:wrap}
+.tag{font-size:11px;padding:2px 8px;border-radius:99px;font-weight:500;background:#F1F5F9;color:#475569}
+.tag-ok{background:#F0FDF4;color:#166534}
+.tag-wait{background:#FFF7ED;color:#C2410C}
+
+/* BENTO */
+.bento{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.bento-card{background:#fff;border-radius:14px;border:1px solid #E2E8F0;padding:13px 14px}
+.bento-label{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#94A3B8;margin-bottom:5px}
+.bento-value{font-size:13px;font-weight:600;color:#0F172A;line-height:1.3}
+.bento-sub{font-size:12px;color:#64748B;margin-top:2px}
+
+/* CHECKLIST */
+.check-list{background:#fff;border-radius:16px;border:1px solid #E2E8F0;overflow:hidden}
+.check-list input[type=checkbox]{display:none}
+.check-list label{display:flex;align-items:flex-start;gap:12px;padding:11px 15px;border-bottom:1px solid #F1F5F9;cursor:pointer;font-size:13.5px;color:#334155;transition:background 100ms}
+.check-list label:last-child{border-bottom:none}
+.check-list label:hover{background:#F8FAFC}
+.check-list label::before{content:'';width:20px;min-width:20px;height:20px;border:2px solid #E2E8F0;border-radius:6px;margin-top:1px;transition:all 150ms;flex-shrink:0}
+.check-list input:checked+label{color:#94A3B8;text-decoration:line-through}
+.check-list input:checked+label::before{background:#7C3AED;border-color:#7C3AED;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 12 12' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M2 6l3 3 5-5' stroke='white' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-size:12px;background-repeat:no-repeat;background-position:center}
+
+@media(min-width:768px){
+  .days-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .bento{grid-template-columns:1fr 1fr 1fr 1fr}
+  .check-list label{font-size:14px;padding:12px 18px}
+  .countdown{max-width:400px}
+}
+.check-list.check-urgent{border:1.5px solid #FCA5A5}
+#map{height:320px;border-radius:16px;border:1px solid #E2E8F0;z-index:0}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="../../index.html" class="nav-pill" style="flex-shrink:0;padding:4px 10px;font-size:14px">🏠</a><span style="color:#CBD5E1;flex-shrink:0;padding:0 2px">·</span><span class="nav-logo">🏂 北海道</span>
+    <span class="nav-dot">·</span>
+    <a href="index.html" class="nav-pill active">總覽</a>
+    <a href="day01-0228.html" class="nav-pill">2/28</a>
+    <a href="day02-0301.html" class="nav-pill">3/1</a>
+    <a href="day03-0302.html" class="nav-pill">3/2</a>
+    <a href="day04-0303.html" class="nav-pill">3/3</a>
+    <a href="day05-0304.html" class="nav-pill">3/4</a>
+    <a href="day06-0305.html" class="nav-pill">3/5</a>
+    <a href="day07-0306.html" class="nav-pill">3/6</a>
+    <a href="day08-0307.html" class="nav-pill">3/7</a>
+    <a href="day09-0308.html" class="nav-pill">3/8</a>
+    <a href="#todo" class="nav-pill" style="color:#d97706;font-weight:600">📝 待確認</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">日本 · 北海道滑雪 2027</div>
+    <div class="hero-title">9 天 8 夜<br>北海道滑雪行</div>
+    <div class="hero-sub">2027/2/28（日）出發 → 3/8（一）回國 · 小樽 4 晚＋札幌 4 晚</div>
+    <div class="countdown" id="countdown">
+      <div class="countdown-item"><span class="countdown-num" id="cd-days">—</span><div class="countdown-label">天</div></div>
+      <div class="countdown-divider">:</div>
+      <div class="countdown-item"><span class="countdown-num" id="cd-hrs">—</span><div class="countdown-label">時</div></div>
+      <div class="countdown-divider">:</div>
+      <div class="countdown-item"><span class="countdown-num" id="cd-min">—</span><div class="countdown-label">分</div></div>
+    </div>
+  </div>
+</div>
+
+<div class="content">
+
+  <div class="alert-w">
+    <div class="alert-icon">⏰</div>
+    <div class="alert-body">
+      <strong>12/18 札幌國際巴士公布班次</strong>
+      <p>公布後決定 3/1 要搭巴士，還是 JR 到錢函讓教練接。</p>
+    </div>
+  </div>
+
+  <div class="sec-label">住宿地圖</div>
+  <div id="map"></div>
+
+  <div class="sec-label">行程總覽</div>
+  <div class="days-grid">
+
+    <a href="day01-0228.html" class="day-card">
+      <div class="day-card-accent" style="background:#1E6091"></div>
+      <div class="day-card-body">
+        <div class="day-card-meta"><span class="day-num">Day 1</span><span class="day-date-badge">2/28（日）</span></div>
+        <div class="day-card-title">桃園 → 小樽</div>
+        <div class="day-card-tags">
+          <span class="tag tag-ok">TR892 · 12:20</span>
+          <span class="tag tag-ok">住 OMO5 小樽</span>
+        </div>
+      </div>
+    </a>
+
+    <a href="day02-0301.html" class="day-card">
+      <div class="day-card-accent" style="background:#7C3AED"></div>
+      <div class="day-card-body">
+        <div class="day-card-meta"><span class="day-num">Day 2</span><span class="day-date-badge">3/1（一）</span></div>
+        <div class="day-card-title">札幌國際 · 教練課</div>
+        <div class="day-card-tags">
+          <span class="tag">教練課</span>
+          <span class="tag tag-wait">交通方案待選</span>
+        </div>
+      </div>
+    </a>
+
+    <a href="day03-0302.html" class="day-card">
+      <div class="day-card-accent" style="background:#7C3AED"></div>
+      <div class="day-card-body">
+        <div class="day-card-meta"><span class="day-num">Day 3</span><span class="day-date-badge">3/2（二）</span></div>
+        <div class="day-card-title">自由滑雪</div>
+        <div class="day-card-tags">
+          <span class="tag">自由滑</span>
+          <span class="tag tag-wait">雪場三選一</span>
+        </div>
+      </div>
+    </a>
+
+    <a href="day04-0303.html" class="day-card">
+      <div class="day-card-accent" style="background:#BE185D"></div>
+      <div class="day-card-body">
+        <div class="day-card-meta"><span class="day-num">Day 4</span><span class="day-date-badge">3/3（三）</span></div>
+        <div class="day-card-title">觀光（或滑第三天）</div>
+        <div class="day-card-tags">
+          <span class="tag">彈性日</span>
+          <span class="tag tag-wait">觀光／滑雪</span>
+        </div>
+      </div>
+    </a>
+
+    <a href="day05-0304.html" class="day-card">
+      <div class="day-card-accent" style="background:#BE185D"></div>
+      <div class="day-card-body">
+        <div class="day-card-meta"><span class="day-num">Day 5</span><span class="day-date-badge">3/4（四）</span></div>
+        <div class="day-card-title">小樽 → 札幌</div>
+        <div class="day-card-tags">
+          <span class="tag tag-ok">換住宿</span>
+          <span class="tag">小樽 → 札幌</span>
+        </div>
+      </div>
+    </a>
+
+    <a href="day06-0305.html" class="day-card">
+      <div class="day-card-accent" style="background:#7C3AED"></div>
+      <div class="day-card-body">
+        <div class="day-card-meta"><span class="day-num">Day 6</span><span class="day-date-badge">3/5（五）</span></div>
+        <div class="day-card-title">手稻滑雪（第一天）</div>
+        <div class="day-card-tags">
+          <span class="tag">手稻</span>
+          <span class="tag tag-wait">教練課待決定</span>
+        </div>
+      </div>
+    </a>
+
+    <a href="day07-0306.html" class="day-card">
+      <div class="day-card-accent" style="background:#7C3AED"></div>
+      <div class="day-card-body">
+        <div class="day-card-meta"><span class="day-num">Day 7</span><span class="day-date-badge">3/6（六）</span></div>
+        <div class="day-card-title">手稻滑雪（第二天）</div>
+        <div class="day-card-tags">
+          <span class="tag">手稻</span>
+          <span class="tag">自由滑</span>
+        </div>
+      </div>
+    </a>
+
+    <a href="day08-0307.html" class="day-card">
+      <div class="day-card-accent" style="background:#BE185D"></div>
+      <div class="day-card-body">
+        <div class="day-card-meta"><span class="day-num">Day 8</span><span class="day-date-badge">3/7（日）</span></div>
+        <div class="day-card-title">札幌 · 未安排</div>
+        <div class="day-card-tags">
+          <span class="tag tag-wait">未安排</span>
+        </div>
+      </div>
+    </a>
+
+    <a href="day09-0308.html" class="day-card">
+      <div class="day-card-accent" style="background:#1E6091"></div>
+      <div class="day-card-body">
+        <div class="day-card-meta"><span class="day-num">Day 9</span><span class="day-date-badge">3/8（一）</span></div>
+        <div class="day-card-title">札幌 → 新千歲 → 桃園</div>
+        <div class="day-card-tags">
+          <span class="tag tag-ok">TR893 · 18:15</span>
+          <span class="tag">行李寄放</span>
+        </div>
+      </div>
+    </a>
+
+  </div>
+
+  <div class="sec-label">班機與住宿</div>
+  <div class="bento">
+    <div class="bento-card">
+      <div class="bento-label">去程班機</div>
+      <div class="bento-value">TR892</div>
+      <div class="bento-sub">2/28 · TPE T1 12:20 → CTS 17:00</div>
+    </div>
+    <div class="bento-card">
+      <div class="bento-label">回程班機</div>
+      <div class="bento-value">TR893</div>
+      <div class="bento-sub">3/8 · CTS 18:15 → TPE T1 22:05</div>
+    </div>
+    <div class="bento-card">
+      <div class="bento-label">2/28–3/4 住宿</div>
+      <div class="bento-value">OMO5 小樽</div>
+      <div class="bento-sub">小樽 · 4 晚</div>
+    </div>
+    <div class="bento-card">
+      <div class="bento-label">3/4–3/8 住宿</div>
+      <div class="bento-value">SAPPORO STREAM HOTEL</div>
+      <div class="bento-sub">札幌 · 4 晚</div>
+    </div>
+  </div>
+
+  <div class="sec-label" id="todo">需要提早預訂／決定</div>
+  <div class="check-list check-urgent">
+    <input type="checkbox" id="b1"><label for="b1">12/18 看札幌國際巴士班次，決定 3/1 交通</label>
+    <input type="checkbox" id="b2"><label for="b2">確認 3/1 教練課預約、會合時間與地點</label>
+    <input type="checkbox" id="b3"><label for="b3">選定 3/2 雪場（選 Kiroro 要預訂接駁巴士）</label>
+    <input type="checkbox" id="b4"><label for="b4">決定 3/5 要不要上教練課</label>
+    <input type="checkbox" id="b5"><label for="b5">確認 3/5、3/6 札幌 ↔ 手稻的交通</label>
+    <input type="checkbox" id="b6"><label for="b6">雪具：租借或自備</label>
+    <input type="checkbox" id="b7"><label for="b7">TR892／TR893 托運行李與雪具加購</label>
+    <input type="checkbox" id="b8"><label for="b8">旅遊險（確認涵蓋滑雪）</label>
+  </div>
+
+  <div class="sec-label">帶好就行</div>
+  <div class="check-list">
+    <input type="checkbox" id="p1"><label for="p1">護照</label>
+    <input type="checkbox" id="p2"><label for="p2">Visit Japan Web</label>
+    <input type="checkbox" id="p3"><label for="p3">日圓與信用卡</label>
+    <input type="checkbox" id="p4"><label for="p4">eSIM／網路</label>
+    <input type="checkbox" id="p5"><label for="p5">雪衣、雪褲、保暖內層</label>
+    <input type="checkbox" id="p6"><label for="p6">手套、毛帽、面罩、雪鏡</label>
+    <input type="checkbox" id="p7"><label for="p7">防滑鞋</label>
+    <input type="checkbox" id="p8"><label for="p8">防曬、行動電源</label>
+  </div>
+
+</div>
+
+<script>
+(function(){
+  var target = new Date('2027-02-28T12:20:00+08:00').getTime();
+  function tick(){
+    var diff = Math.max(0, target - Date.now());
+    document.getElementById('cd-days').textContent = Math.floor(diff / 86400000);
+    document.getElementById('cd-hrs').textContent = String(Math.floor(diff % 86400000 / 3600000)).padStart(2,'0');
+    document.getElementById('cd-min').textContent = String(Math.floor(diff % 3600000 / 60000)).padStart(2,'0');
+  }
+  tick();
+  setInterval(tick, 30000);
+})();
+document.querySelectorAll('input[type=checkbox]').forEach(function(cb){
+  var k = 'hkd_idx_' + cb.id;
+  try {
+    if (localStorage.getItem(k)) cb.checked = true;
+    cb.addEventListener('change', function(){
+      if (cb.checked) localStorage.setItem(k, '1');
+      else localStorage.removeItem(k);
+    });
+  } catch (e) {}
+});
+if (window.L) {
+  var map = L.map('map', {scrollWheelZoom:false});
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {attribution:'© OpenStreetMap', maxZoom:18}).addTo(map);
+  // 座標為城市層級的概略位置
+  var cts = [42.7752,141.6923], otaru = [43.1975,140.9940], sapporo = [43.0555,141.3530];
+  [[cts,'新千歲機場（CTS）'],[otaru,'小樽 · OMO5（2/28–3/4）'],[sapporo,'札幌 · STREAM HOTEL（3/4–3/8）']].forEach(function(s){
+    L.circleMarker(s[0], {radius:8, color:'#fff', weight:2, fillColor:'#7C3AED', fillOpacity:1}).addTo(map).bindTooltip(s[1]);
+  });
+  var route = L.polyline([cts,otaru,sapporo,cts], {color:'#7C3AED', weight:3, opacity:.7}).addTo(map);
+  map.fitBounds(route.getBounds(), {padding:[30,30]});
+  map.on('mouseover', function(){ map.scrollWheelZoom.enable(); });
+  map.on('mouseout', function(){ map.scrollWheelZoom.disable(); });
+}
+</script>
+</body>
+</html>

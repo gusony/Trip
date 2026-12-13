@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>3/5 手稻滑雪（第一天） · 北海道滑雪 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',-apple-system,'PingFang TC',sans-serif;background:#F0F4F8;color:#0F172A;font-size:16px;line-height:1.6;min-height:100vh}
+a{text-decoration:none;color:inherit}
+
+/* NAV */
+.nav{background:#fff;border-bottom:1px solid #E2E8F0;position:sticky;top:0;z-index:100;padding:0 20px}
+.nav-inner{max-width:960px;margin:0 auto;display:flex;align-items:center;height:52px;gap:6px;overflow-x:auto;scrollbar-width:none}
+.nav-inner::-webkit-scrollbar{display:none}
+.nav-logo{font-size:15px;font-weight:700;color:#0F172A;flex-shrink:0;margin-right:4px}
+.nav-dot{color:#CBD5E1;flex-shrink:0}
+.nav-pill{flex-shrink:0;padding:5px 12px;border-radius:99px;font-size:13px;font-weight:500;color:#64748B;transition:all 150ms}
+.nav-pill:hover{background:#F1F5F9}
+.nav-pill.active{background:#7C3AED;color:#fff}
+
+/* HERO */
+.hero{background:linear-gradient(135deg,#2E1065 0%,#6D28D9 100%);color:#fff;padding:36px 20px 32px}
+.hero-inner{max-width:960px;margin:0 auto}
+.day-badge{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;background:rgba(255,255,255,.15);padding:4px 10px;border-radius:99px;margin-bottom:10px}
+.hero-title{font-size:28px;font-weight:700;line-height:1.25;margin-bottom:8px}
+.hero-sub{font-size:14px;color:rgba(255,255,255,.8)}
+
+/* CONTENT */
+.content{max-width:960px;margin:0 auto;padding:20px 16px 60px}
+.sec-label{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#94A3B8;margin:24px 0 12px 2px}
+.alert-w{background:#FFF7ED;border:1px solid #FED7AA;border-radius:14px;padding:14px 16px;margin-bottom:12px;font-size:14px;color:#78350F;line-height:1.5}
+.alert-w strong{display:block;color:#C2410C;font-weight:600;margin-bottom:3px}
+.alert-i{background:#F5F3FF;border:1px solid #DDD6FE;border-radius:14px;padding:14px 16px;margin-bottom:12px;font-size:14px;color:#2E1065;line-height:1.5}
+.alert-i strong{display:block;color:#6D28D9;font-weight:600;margin-bottom:3px}
+
+/* TIMELINE */
+.tl{position:relative;padding-left:72px}
+.tl::before{content:'';position:absolute;left:54px;top:8px;bottom:8px;width:2px;background:#DDD6FE}
+.tl-item{position:relative;padding-bottom:16px}
+.tl-time{position:absolute;left:-72px;top:14px;width:50px;text-align:right;font-size:13px;font-weight:600;color:#6D28D9}
+.tl-dot{position:absolute;left:-23px;top:18px;width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid #7C3AED}
+.tl-dot.key{background:#7C3AED}
+.tl-card{background:#fff;border:1px solid #E2E8F0;border-radius:14px;padding:12px 14px}
+.tl-title{font-size:15px;font-weight:600;color:#0F172A}
+.tl-sub{font-size:13px;color:#64748B;margin-top:2px}
+.tl-est{font-size:12px;color:#94A3B8;margin-top:4px}
+.tl-wait{display:inline-block;font-size:11px;font-weight:600;color:#C2410C;background:#FFF7ED;border:1px solid #FED7AA;padding:1px 7px;border-radius:99px;margin-top:6px}
+
+/* CHECKLIST */
+.check-list{background:#fff;border-radius:16px;border:1px solid #E2E8F0;overflow:hidden}
+.check-list input[type=checkbox]{display:none}
+.check-list label{display:flex;align-items:flex-start;gap:12px;padding:12px 16px;border-bottom:1px solid #F1F5F9;cursor:pointer;font-size:14px;color:#334155;transition:background 100ms}
+.check-list label:last-child{border-bottom:none}
+.check-list label:hover{background:#F8FAFC}
+.check-list label::before{content:'';width:20px;min-width:20px;height:20px;border:2px solid #E2E8F0;border-radius:6px;margin-top:1px;transition:all 150ms;flex-shrink:0}
+.check-list input:checked+label{color:#94A3B8;text-decoration:line-through}
+.check-list input:checked+label::before{background:#7C3AED;border-color:#7C3AED;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 12 12' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M2 6l3 3 5-5' stroke='white' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-size:12px;background-repeat:no-repeat;background-position:center}
+
+/* BOTTOM NAV */
+.bnav{max-width:960px;margin:24px auto 0;display:flex;justify-content:space-between;gap:10px}
+.bnav a{flex:1;padding:12px 14px;border-radius:12px;background:#fff;border:1px solid #E2E8F0;font-size:13px;font-weight:500;color:#475569}
+.bnav a.next{background:#7C3AED;border-color:#7C3AED;color:#fff;text-align:right}
+.drive-badge{display:inline-block;font-size:12px;color:#64748B;background:#fff;border:1px dashed #CBD5E1;border-radius:99px;padding:3px 10px}
+.tl-time{left:-84px;width:56px;white-space:nowrap}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="../../index.html" class="nav-pill" style="flex-shrink:0;padding:4px 10px;font-size:14px">🏠</a><span style="color:#CBD5E1;flex-shrink:0;padding:0 2px">·</span><span class="nav-logo">🏂 北海道</span>
+    <span class="nav-dot">·</span>
+    <a href="index.html" class="nav-pill">總覽</a>
+    <a href="day01-0228.html" class="nav-pill">2/28</a>
+    <a href="day02-0301.html" class="nav-pill">3/1</a>
+    <a href="day03-0302.html" class="nav-pill">3/2</a>
+    <a href="day04-0303.html" class="nav-pill">3/3</a>
+    <a href="day05-0304.html" class="nav-pill">3/4</a>
+    <a href="day06-0305.html" class="nav-pill active">3/5</a>
+    <a href="day07-0306.html" class="nav-pill">3/6</a>
+    <a href="day08-0307.html" class="nav-pill">3/7</a>
+    <a href="day09-0308.html" class="nav-pill">3/8</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="day-badge">Day 6 · 3/5（五）</div>
+    <div class="hero-title">手稻滑雪（第一天）</div>
+    <div class="hero-sub">札幌出發 · 住 SAPPORO STREAM HOTEL</div>
+  </div>
+</div>
+
+<div class="content">
+
+  <div class="alert-i">
+    <strong>手稻兩天的排法（待決定）</strong>
+    方案一：3/5 上教練課，3/6 自己滑<br>方案二：兩天都自己滑
+  </div>
+
+  <div class="sec-label">時間軸</div>
+  <div class="tl">
+
+    <div class="tl-item">
+      <span class="tl-time">早上</span>
+      <span class="tl-dot"></span>
+      <div class="tl-card">
+        <div class="tl-title">SAPPORO STREAM HOTEL 出發</div>
+        <span class="tl-wait">交通待確認</span>
+      </div>
+    </div>
+
+    <div class="tl-item">
+      <span class="tl-time">全天</span>
+      <span class="tl-dot key"></span>
+      <div class="tl-card">
+        <div class="tl-title">手稻滑雪</div>
+        <div class="tl-sub">方案一：教練課；方案二：自己滑</div>
+      </div>
+    </div>
+
+    <div class="tl-item">
+      <span class="tl-time">傍晚</span>
+      <span class="tl-dot"></span>
+      <div class="tl-card">
+        <div class="tl-title">回 SAPPORO STREAM HOTEL</div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="sec-label">出發前確認</div>
+  <div class="check-list">
+    <input type="checkbox" id="c1"><label for="c1">決定要不要上教練課（要的話預約）</label>
+    <input type="checkbox" id="c2"><label for="c2">確認札幌 ↔ 手稻的交通</label>
+    <input type="checkbox" id="c3"><label for="c3">纜車券</label>
+  </div>
+
+  <div class="bnav">
+    <a href="day05-0304.html">← 3/4</a>
+    <a href="day07-0306.html" class="next">3/6 →</a>
+  </div>
+
+</div>
+
+<script>
+document.querySelector('.nav-pill.active').scrollIntoView({inline:'center',block:'nearest'});
+document.querySelectorAll('input[type=checkbox]').forEach(function(cb){
+  var k = 'hkd_0305_' + cb.id;
+  try {
+    if (localStorage.getItem(k)) cb.checked = true;
+    cb.addEventListener('change', function(){
+      if (cb.checked) localStorage.setItem(k, '1');
+      else localStorage.removeItem(k);
+    });
+  } catch (e) {}
+});
+</script>
+</body>
+</html>
