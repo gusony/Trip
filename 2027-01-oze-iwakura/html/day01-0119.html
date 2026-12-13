@@ -63,6 +63,10 @@ a{text-decoration:none;color:inherit}
 .bnav{max-width:960px;margin:24px auto 0;display:flex;justify-content:space-between;gap:10px}
 .bnav a{flex:1;padding:12px 14px;border-radius:12px;background:#fff;border:1px solid #E2E8F0;font-size:13px;font-weight:500;color:#475569}
 .bnav a.next{background:#0EA5E9;border-color:#0EA5E9;color:#fff;text-align:right}
+.tl-time{left:-84px;width:56px;white-space:nowrap}
+.alert-r{background:#FEF2F2;border:2px solid #DC2626;border-radius:14px;padding:16px 18px;margin-bottom:12px;font-size:15px;color:#7F1D1D;line-height:1.6;box-shadow:0 4px 16px rgba(220,38,38,.18)}
+.alert-r strong{display:block;color:#B91C1C;font-size:17px;font-weight:700;margin-bottom:4px}
+.alert-r a{color:#B91C1C;font-weight:700;text-decoration:underline;white-space:nowrap}
 </style>
 </head>
 <body>
@@ -83,27 +87,49 @@ a{text-decoration:none;color:inherit}
   <div class="hero-inner">
     <div class="day-badge">Day 1 · 1/19（二）</div>
     <div class="hero-title">抵達成田 → 新宿</div>
-    <div class="hero-sub">NZ4932 落地成田 T2 · Skyliner 進市區 · 住 Shinjuku Washington Hotel</div>
+    <div class="hero-sub">NZ4932 · 桃園 T2 15:20 → 成田 T1 19:20 · 住 Shinjuku Washington Hotel</div>
   </div>
 </div>
 
 <div class="content">
 
+  <div class="alert-r">
+    <strong>📞 起飛前打給長榮：備註雪具託運</strong>
+    首段 NZ4932／BR196 是長榮執飛。最晚 <b>1/17（日）15:20 前</b>（起飛 48 小時前）致電長榮客服 <a href="tel:+886225011999">+886-2-25011999</a>，用訂位代號（見行程單）確認訂位，並備註會攜帶<b>一個板袋（一人份雪具）託運</b>。
+  </div>
+
   <div class="alert-w">
-    <strong>落地時間與末班車需確認</strong>
-    NZ4932 預計 19:30 落地，實際時間待確認。Skyliner 成田末班車約 22:30–23:00（來源不一）。若趕不上末班車，需另外安排交通。
+    <strong>落地後要趕進市區的末班車</strong>
+    19:20 落地成田 T1，出關加領雪具抓 1 小時以上。Skyliner 成田末班車約 22:30–23:00（來源不一）。若趕不上末班車，需另外安排交通。
   </div>
 
   <div class="sec-label">時間軸</div>
   <div class="tl">
 
     <div class="tl-item">
-      <span class="tl-time">19:30</span>
+      <span class="tl-time">約 13:20</span>
+      <span class="tl-dot"></span>
+      <div class="tl-card">
+        <div class="tl-title">抵達桃園機場 T2</div>
+        <div class="tl-sub">起飛前 2 小時，報到與雪具託運</div>
+      </div>
+    </div>
+
+    <div class="tl-item">
+      <span class="tl-time">15:20</span>
       <span class="tl-dot key"></span>
       <div class="tl-card">
-        <div class="tl-title">落地成田 T2</div>
-        <div class="tl-sub">NZ4932（紐西蘭航空，長榮營運）</div>
-        <span class="tl-wait">實際落地時間待確認</span>
+        <div class="tl-title">NZ4932 起飛</div>
+        <div class="tl-sub">桃園 TPE T2 → 成田 NRT T1 · 長榮 BR196 執飛</div>
+      </div>
+    </div>
+
+    <div class="tl-item">
+      <span class="tl-time">19:20</span>
+      <span class="tl-dot key"></span>
+      <div class="tl-card">
+        <div class="tl-title">落地成田 T1</div>
+        <div class="tl-sub">日本時間 · 飛行約 3 小時</div>
       </div>
     </div>
 
@@ -111,8 +137,8 @@ a{text-decoration:none;color:inherit}
       <span class="tl-time">約 20:30</span>
       <span class="tl-dot"></span>
       <div class="tl-card">
-        <div class="tl-title">入境、提領行李</div>
-        <div class="tl-sub">時間為估計，依實際落地時間調整</div>
+        <div class="tl-title">入境、提領行李與雪具</div>
+        <div class="tl-sub">時間為估計</div>
       </div>
     </div>
 
@@ -120,19 +146,9 @@ a{text-decoration:none;color:inherit}
       <span class="tl-time">約 21:00</span>
       <span class="tl-dot"></span>
       <div class="tl-card">
-        <div class="tl-title">搭 Skyliner 前往日暮里／上野</div>
-        <div class="tl-sub">成田 T2 → 日暮里約 36 分鐘</div>
-        <div class="tl-est">班次與末班車時間待確認</div>
-      </div>
-    </div>
-
-    <div class="tl-item">
-      <span class="tl-time">約 22:00</span>
-      <span class="tl-dot"></span>
-      <div class="tl-card">
-        <div class="tl-title">換乘地鐵前往新宿</div>
-        <div class="tl-sub">日暮里／上野 → 新宿</div>
-        <div class="tl-est">路線與時間待查</div>
+        <div class="tl-title">搭車進市區</div>
+        <div class="tl-sub">目前規劃：Skyliner（成田 T1）→ 日暮里 → 轉車到新宿</div>
+        <span class="tl-wait">交通方式與末班車待確認</span>
       </div>
     </div>
 
@@ -141,8 +157,8 @@ a{text-decoration:none;color:inherit}
       <span class="tl-dot key"></span>
       <div class="tl-card">
         <div class="tl-title">入住 Shinjuku Washington Hotel - Main Building</div>
-        <div class="tl-sub">新宿一晚</div>
-        <div class="tl-est">入住時間與晚到登記待確認</div>
+        <div class="tl-sub">西新宿 3-2-9 · 14:00 後可入住</div>
+        <div class="tl-est">晚到登記待確認</div>
       </div>
     </div>
 
@@ -150,7 +166,7 @@ a{text-decoration:none;color:inherit}
 
   <div class="sec-label">出發前確認</div>
   <div class="check-list">
-    <input type="checkbox" id="d1c1"><label for="d1c1">確認 NZ4932 實際落地時間</label>
+    <input type="checkbox" id="d1c5"><label for="d1c5">致電長榮 +886-2-25011999 備註板袋一個（1/17 15:20 前）</label>
     <input type="checkbox" id="d1c2"><label for="d1c2">確認 Skyliner 成田末班車時間（22:30 或 23:00）</label>
     <input type="checkbox" id="d1c3"><label for="d1c3">若趕不上末班車，預先規劃替代交通</label>
     <input type="checkbox" id="d1c4"><label for="d1c4">確認 Shinjuku Washington 晚到入住的登記方式</label>

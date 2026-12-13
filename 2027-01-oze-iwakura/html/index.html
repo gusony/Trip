@@ -79,6 +79,9 @@ a{text-decoration:none;color:inherit}
   .check-list label{font-size:14px;padding:12px 18px}
   .countdown{max-width:400px}
 }
+.alert-r{background:#FEF2F2;border:2px solid #DC2626;border-radius:14px;padding:16px 18px;margin-bottom:12px;font-size:15px;color:#7F1D1D;line-height:1.6;box-shadow:0 4px 16px rgba(220,38,38,.18)}
+.alert-r strong{display:block;color:#B91C1C;font-size:17px;font-weight:700;margin-bottom:4px}
+.alert-r a{color:#B91C1C;font-weight:700;text-decoration:underline;white-space:nowrap}
 </style>
 </head>
 <body>
@@ -113,6 +116,11 @@ a{text-decoration:none;color:inherit}
 
 <div class="content">
 
+  <div class="alert-r">
+    <strong>📞 起飛前打給長榮：備註雪具託運</strong>
+    首段 NZ4932／BR196 是長榮執飛。最晚 <b>1/17（日）15:20 前</b>（起飛 48 小時前）致電長榮客服 <a href="tel:+886225011999">+886-2-25011999</a>，用訂位代號（見行程單）確認訂位，並備註會攜帶<b>一個板袋（一人份雪具）託運</b>。
+  </div>
+
   <div class="alert-w">
     <div class="alert-icon">⚠️</div>
     <div class="alert-body">
@@ -130,7 +138,7 @@ a{text-decoration:none;color:inherit}
         <div class="day-card-meta"><span class="day-num">Day 1</span><span class="day-date-badge">1/19（二）</span></div>
         <div class="day-card-title">抵達成田 → 新宿</div>
         <div class="day-card-tags">
-          <span class="tag tag-ok">NZ4932 · T2</span>
+          <span class="tag tag-ok">NZ4932 · T1 19:20</span>
           <span class="tag tag-wait">Skyliner 末班車待確認</span>
         </div>
       </div>
@@ -143,6 +151,7 @@ a{text-decoration:none;color:inherit}
         <div class="day-card-title">尾瀬岩鞍 · 滑雪日</div>
         <div class="day-card-tags">
           <span class="tag tag-wait">雪場住宿待確認</span>
+          <span class="tag">新宿出發搭巴士</span>
           <span class="tag">滑雪行程待規劃</span>
         </div>
       </div>
@@ -179,7 +188,7 @@ a{text-decoration:none;color:inherit}
     <div class="bento-card">
       <div class="bento-label">去程班機</div>
       <div class="bento-value">NZ4932</div>
-      <div class="bento-sub">1/19 · 成田 T2 · 預計 19:30 落地</div>
+      <div class="bento-sub">1/19 · 桃園 T2 15:20 → 成田 T1 19:20 · 長榮 BR196 執飛</div>
     </div>
     <div class="bento-card">
       <div class="bento-label">回程班機</div>
@@ -200,7 +209,8 @@ a{text-decoration:none;color:inherit}
 
   <div class="sec-label" id="todo">待確認事項（勾選追蹤）</div>
   <div class="check-list">
-    <input type="checkbox" id="t1"><label for="t1">去程 NZ4932 實際落地時間</label>
+    <input type="checkbox" id="t9"><label for="t9">致電長榮 +886-2-25011999 備註板袋一個（1/17 15:20 前）</label>
+    <input type="checkbox" id="t10"><label for="t10">捷星 GK13 加購雪具託運行李</label>
     <input type="checkbox" id="t2"><label for="t2">GK13 起飛時間（08:30 或 09:15）與航廈（T2 或 T3）</label>
     <input type="checkbox" id="t3"><label for="t3">1/19 Skyliner 末班車時間（成田 22:30 或 23:00）是否趕得上落地後的班次</label>
     <input type="checkbox" id="t4"><label for="t4">1/24 Skyliner 首班車時間（日暮里 05:40 或 05:45）</label>
