@@ -59,6 +59,24 @@ a{text-decoration:none;color:inherit}
 .check-list input:checked+label{color:#94A3B8;text-decoration:line-through}
 .check-list input:checked+label::before{background:#0EA5E9;border-color:#0EA5E9;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 12 12' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M2 6l3 3 5-5' stroke='white' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-size:12px;background-repeat:no-repeat;background-position:center}
 
+
+/* PLAN */
+.plan{background:#fff;border:1px solid #E2E8F0;border-radius:14px;padding:14px 16px;margin-bottom:12px}
+.plan.a{border-color:#0EA5E9;box-shadow:0 0 0 2px rgba(14,165,233,.12)}
+.plan-h{font-size:15px;font-weight:700;color:#0F172A;margin-bottom:2px}
+.plan-h span{display:inline-block;font-size:11px;font-weight:700;color:#fff;background:#0EA5E9;border-radius:99px;padding:1px 8px;margin-right:6px}
+.plan.b .plan-h span{background:#64748B}
+.plan-s{font-size:13px;color:#64748B;margin-bottom:8px}
+.ptable{width:100%;border-collapse:collapse;font-size:13px}
+.ptable th{text-align:left;font-size:11px;font-weight:600;letter-spacing:.06em;color:#94A3B8;padding:4px 6px;border-bottom:1px solid #E2E8F0}
+.ptable td{padding:6px;border-bottom:1px solid #F1F5F9;color:#334155}
+.ptable tr:last-child td{border-bottom:none}
+.ptable tr.hl td{background:#F0F9FF;font-weight:600;color:#0C4A6E}
+.ptable tr.last td{color:#C2410C;font-weight:600}
+.links{display:flex;flex-direction:column;gap:8px}
+.links a{display:block;background:#fff;border:1px solid #E2E8F0;border-radius:12px;padding:10px 14px;font-size:14px;color:#0369A1;font-weight:500}
+.links a small{display:block;color:#94A3B8;font-weight:400;font-size:12px}
+
 /* BOTTOM NAV */
 .bnav{max-width:960px;margin:24px auto 0;display:flex;justify-content:space-between;gap:10px}
 .bnav a{flex:1;padding:12px 14px;border-radius:12px;background:#fff;border:1px solid #E2E8F0;font-size:13px;font-weight:500;color:#475569}
@@ -95,12 +113,52 @@ a{text-decoration:none;color:inherit}
 
   <div class="alert-r">
     <strong>📞 起飛前打給長榮：備註雪具託運</strong>
-    首段 NZ4932／BR196 是長榮執飛。最晚 <b>1/17（日）15:20 前</b>（起飛 48 小時前）致電長榮客服 <a href="tel:+886225011999">+886-2-25011999</a>，用訂位代號（見行程單）確認訂位，並備註會攜帶<b>一個板袋（一人份雪具）託運</b>。
+    首段 NZ4932／BR196 是長榮執飛。最晚 <b>1/17（日）15:20 前</b>（起飛 48 小時前）致電長榮客服 <a href="tel:+886225011999">+886-2-25011999</a>，用訂位代號（見行程單）確認訂位，並備註會攜帶<b>一個板袋（雪具）託運</b>。
   </div>
 
   <div class="alert-w">
     <strong>落地後要趕進市區的末班車</strong>
-    19:20 落地成田 T1，出關加領雪具抓 1 小時以上。Skyliner 成田末班車約 22:30–23:00（來源不一）。若趕不上末班車，需另外安排交通。
+    19:20 落地成田 T1，出關加領雪具抓 1 小時以上，預估 21:00 入境。N'EX 末班 21:44、Skyliner 末班 23:00（官方時刻表，2026/11/21 改正版）。
+  </div>
+
+  <div class="sec-label">進市區方案</div>
+
+  <div class="plan a">
+    <div class="plan-h"><span>Plan A</span>21:44 N'EX 直達新宿（現場購票）</div>
+    <div class="plan-s">不用轉乘 · 23:12 抵達新宿站 · 約 ¥3,330（普通車指定席）· 不用事先買，入境後到 T1 地下 JR 售票處／指定席券售票機現買</div>
+    <div class="tl-est">⚠️ N'EX 在東京站會分離成「新宿」與「大船」兩段，月台上與車票都要確認搭乘<b>新宿行車廂</b>。</div>
+  </div>
+
+  <div class="plan b">
+    <div class="plan-h"><span>Plan B</span>入境很快，改搭更早的 N'EX</div>
+    <div class="plan-s">成田空港 T1 → 新宿（平日，不轉乘）</div>
+    <table class="ptable">
+      <tr><th>發車</th><th>班次</th><th>抵達新宿</th></tr>
+      <tr><td>19:49</td><td>N'EX 50</td><td>21:18</td></tr>
+      <tr class="hl"><td>20:44</td><td>N'EX 52</td><td>22:09</td></tr>
+      <tr class="last"><td>21:44（Plan A）</td><td>N'EX 54（末班）</td><td>23:12</td></tr>
+    </table>
+  </div>
+
+  <div class="plan b">
+    <div class="plan-h"><span>Plan B</span>錯過 N'EX：Skyliner ＋ JR 轉車</div>
+    <div class="plan-s">成田機場 T1 → 日暮里（約 41 分，抵達時間為估算）→ JR 山手線到新宿（約 25 分）</div>
+    <table class="ptable">
+      <tr><th>T1 發車</th><th>抵達日暮里（約）</th></tr>
+      <tr><td>20:00 · 20:18 · 20:40</td><td>20:41 · 20:59 · 21:21</td></tr>
+      <tr class="hl"><td>21:00 · 21:20 · 21:40</td><td>21:41 · 22:01 · 22:21</td></tr>
+      <tr><td>22:00 · 22:20 · 22:40</td><td>22:41 · 23:01 · 23:21</td></tr>
+      <tr class="last"><td>23:00（末班）</td><td>23:41</td></tr>
+    </table>
+    <div class="tl-est">Skyliner 全車對號。現場在 T1 站的 Skyliner 售票窗口或自動售票機買，也可用 e-ticket（1/19 的票最早 12/20 開賣）。JR 日暮里 → 新宿的末班車我還沒查證。</div>
+  </div>
+
+  <div class="sec-label">現場購票教學（官方繁中）</div>
+  <div class="links">
+    <a href="https://www.jreast.co.jp/tc/multi/nex/tickets/" target="_blank" rel="noopener">N'EX 成田特快 購票方式（JR 東日本，繁中）<small>成田機場站售票處／指定席券售票機；座席未指定券可坐空位</small></a>
+    <a href="https://www.keisei.co.jp/keisei/tetudou/skyliner/tc/skyliner/purchase.php" target="_blank" rel="noopener">Skyliner 購票指南（京成電鐵，繁中）<small>窗口與自動售票機皆可刷卡；日暮里～成田機場票價 ¥1,280 ＋ Liner 費 ¥1,300</small></a>
+    <a href="https://www.keisei.co.jp/keisei/tetudou/skyliner/e-ticket/zht/ticket/skyliner-ticket/index.php" target="_blank" rel="noopener">Skyliner e-ticket 線上購票（繁中）<small>只能買到 30 天內的日期</small></a>
+    <a href="https://www.keisei.co.jp/keisei/tetudou/skyliner/tc/traffic/nippori_transfer.php" target="_blank" rel="noopener">日暮里站京成 ⇄ JR 轉乘說明（繁中）</a>
   </div>
 
   <div class="sec-label">時間軸</div>
@@ -148,8 +206,8 @@ a{text-decoration:none;color:inherit}
       <span class="tl-dot"></span>
       <div class="tl-card">
         <div class="tl-title">搭車進市區</div>
-        <div class="tl-sub">目前規劃：Skyliner（成田 T1）→ 日暮里 → 轉車到新宿</div>
-        <span class="tl-wait">交通方式與末班車待確認</span>
+        <div class="tl-sub">Plan A：成田 T1 21:44 N'EX 直達新宿（現場購票）；備案見上方方案</div>
+        <span class="tl-wait">入境時間決定搭哪一班</span>
       </div>
     </div>
 
@@ -168,8 +226,9 @@ a{text-decoration:none;color:inherit}
   <div class="sec-label">出發前確認</div>
   <div class="check-list">
     <input type="checkbox" id="d1c6"><label for="d1c6">準備 NT$1,150 剛好零錢給接送司機</label>
+    <input type="checkbox" id="d1c7"><label for="d1c7">入境後到 T1 JR 售票處現場買 N'EX（新宿行，優先 21:44；先確認新宿行車廂）</label>
     <input type="checkbox" id="d1c5"><label for="d1c5">致電長榮 +886-2-25011999 備註板袋一個（1/17 15:20 前）</label>
-    <input type="checkbox" id="d1c2"><label for="d1c2">確認 Skyliner 成田末班車時間（22:30 或 23:00）</label>
+    <input type="checkbox" id="d1c2" checked><label for="d1c2">Skyliner 成田末班車已查證：23:00（官方）；N'EX 末班 21:44</label>
     <input type="checkbox" id="d1c3"><label for="d1c3">若趕不上末班車，預先規劃替代交通</label>
     <input type="checkbox" id="d1c4"><label for="d1c4">確認 Shinjuku Washington 晚到入住的登記方式</label>
   </div>

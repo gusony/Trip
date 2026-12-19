@@ -59,6 +59,24 @@ a{text-decoration:none;color:inherit}
 .check-list input:checked+label{color:#94A3B8;text-decoration:line-through}
 .check-list input:checked+label::before{background:#0EA5E9;border-color:#0EA5E9;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 12 12' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M2 6l3 3 5-5' stroke='white' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-size:12px;background-repeat:no-repeat;background-position:center}
 
+
+/* PLAN */
+.plan{background:#fff;border:1px solid #E2E8F0;border-radius:14px;padding:14px 16px;margin-bottom:12px}
+.plan.a{border-color:#0EA5E9;box-shadow:0 0 0 2px rgba(14,165,233,.12)}
+.plan-h{font-size:15px;font-weight:700;color:#0F172A;margin-bottom:2px}
+.plan-h span{display:inline-block;font-size:11px;font-weight:700;color:#fff;background:#0EA5E9;border-radius:99px;padding:1px 8px;margin-right:6px}
+.plan.b .plan-h span{background:#64748B}
+.plan-s{font-size:13px;color:#64748B;margin-bottom:8px}
+.ptable{width:100%;border-collapse:collapse;font-size:13px}
+.ptable th{text-align:left;font-size:11px;font-weight:600;letter-spacing:.06em;color:#94A3B8;padding:4px 6px;border-bottom:1px solid #E2E8F0}
+.ptable td{padding:6px;border-bottom:1px solid #F1F5F9;color:#334155}
+.ptable tr:last-child td{border-bottom:none}
+.ptable tr.hl td{background:#F0F9FF;font-weight:600;color:#0C4A6E}
+.ptable tr.last td{color:#C2410C;font-weight:600}
+.links{display:flex;flex-direction:column;gap:8px}
+.links a{display:block;background:#fff;border:1px solid #E2E8F0;border-radius:12px;padding:10px 14px;font-size:14px;color:#0369A1;font-weight:500}
+.links a small{display:block;color:#94A3B8;font-weight:400;font-size:12px}
+
 /* BOTTOM NAV */
 .bnav{max-width:960px;margin:24px auto 0;display:flex;justify-content:space-between;gap:10px}
 .bnav a{flex:1;padding:12px 14px;border-radius:12px;background:#fff;border:1px solid #E2E8F0;font-size:13px;font-weight:500;color:#475569}
@@ -95,32 +113,62 @@ a{text-decoration:none;color:inherit}
     08:30 來自 AeroRoutes 的新班表（2026/12/26 起），多數時刻表寫 09:15。航廈來源有 T2 與 T3 兩種說法。出發前一個月請再確認一次。
   </div>
 
+  <div class="sec-label">去機場方案</div>
+
+  <div class="plan a">
+    <div class="plan-h"><span>Plan A</span>05:25 Skyliner 日暮里 → 空港第2ビル（T2·3）</div>
+    <div class="plan-s">約 06:01 抵達（行車約 36 分，為估算）· 全車對號 · 日暮里～成田機場 ¥1,280 ＋ Liner 費 ¥1,300</div>
+    <div class="tl-est">💡 這班很早，建議前一晚（1/23）就先買好：日暮里站售票處／自動售票機，或 e-ticket（1/24 的票最早 12/25 開賣）。</div>
+  </div>
+
+  <div class="plan b">
+    <div class="plan-h"><span>Plan B</span>起不來或延誤，改搭後面班次</div>
+    <div class="plan-s">日暮里 → 空港第2ビル（週日，抵達時間約為發車 +36 分）</div>
+    <table class="ptable">
+      <tr><th>日暮里發車</th><th>抵達 T2·3（約）</th></tr>
+      <tr class="hl"><td>05:25（Plan A）</td><td>06:01</td></tr>
+      <tr><td>05:46</td><td>06:22</td></tr>
+      <tr><td>06:06</td><td>06:42</td></tr>
+      <tr><td>06:25</td><td>07:01</td></tr>
+      <tr><td>06:46</td><td>07:22</td></tr>
+      <tr><td>07:05</td><td>07:41</td></tr>
+    </table>
+    <div class="tl-est">實際要搭哪班，看 GK13 是 08:30 還是 09:15（待確認），以及報到櫃檯截止時間。</div>
+  </div>
+
+  <div class="sec-label">現場購票教學（官方繁中）</div>
+  <div class="links">
+    <a href="https://www.jreast.co.jp/tc/multi/nex/tickets/" target="_blank" rel="noopener">N'EX 成田特快 購票方式（JR 東日本，繁中）<small>成田機場站售票處／指定席券售票機；座席未指定券可坐空位</small></a>
+    <a href="https://www.keisei.co.jp/keisei/tetudou/skyliner/tc/skyliner/purchase.php" target="_blank" rel="noopener">Skyliner 購票指南（京成電鐵，繁中）<small>窗口與自動售票機皆可刷卡；日暮里～成田機場票價 ¥1,280 ＋ Liner 費 ¥1,300</small></a>
+    <a href="https://www.keisei.co.jp/keisei/tetudou/skyliner/e-ticket/zht/ticket/skyliner-ticket/index.php" target="_blank" rel="noopener">Skyliner e-ticket 線上購票（繁中）<small>只能買到 30 天內的日期</small></a>
+    <a href="https://www.keisei.co.jp/keisei/tetudou/skyliner/tc/traffic/nippori_transfer.php" target="_blank" rel="noopener">日暮里站京成 ⇄ JR 轉乘說明（繁中）</a>
+  </div>
+
   <div class="sec-label">時間軸</div>
   <div class="tl">
 
     <div class="tl-item">
-      <span class="tl-time">約 05:40</span>
+      <span class="tl-time">05:25</span>
       <span class="tl-dot"></span>
       <div class="tl-card">
         <div class="tl-title">日暮里 退房，搭 Skyliner 前往成田</div>
-        <div class="tl-sub">首班車參考時間：05:40–05:45（來源不一）</div>
+        <div class="tl-sub">Plan A：05:25 發車（官方首班）；備案 05:46、06:06</div>
         <div class="tl-est">APA 退房期限 10:00</div>
-        <span class="tl-wait">班次待確認</span>
       </div>
     </div>
 
     <div class="tl-item">
-      <span class="tl-time">約 06:20</span>
+      <span class="tl-time">約 06:01</span>
       <span class="tl-dot key"></span>
       <div class="tl-card">
         <div class="tl-title">抵達成田 T2·3</div>
         <div class="tl-sub">日暮里到成田最快約 36 分鐘</div>
-        <div class="tl-est">以 05:45 班次計算，時間為估計</div>
+        <div class="tl-est">以 05:25 班次計算，時間為估計</div>
       </div>
     </div>
 
     <div class="tl-item">
-      <span class="tl-time">約 07:00</span>
+      <span class="tl-time">約 06:15</span>
       <span class="tl-dot"></span>
       <div class="tl-card">
         <div class="tl-title">辦理登機、行李託運</div>
@@ -156,7 +204,7 @@ a{text-decoration:none;color:inherit}
   <div class="check-list">
     <input type="checkbox" id="d4c1"><label for="d4c1">確認 GK13 起飛時間（08:30 或 09:15）</label>
     <input type="checkbox" id="d4c2"><label for="d4c2">確認 GK13 在成田的航廈（T2 或 T3）與報到時間規定</label>
-    <input type="checkbox" id="d4c3"><label for="d4c3">確認 Skyliner 首班車時間（日暮里 05:40 或 05:45）</label>
+    <input type="checkbox" id="d4c3" checked><label for="d4c3">Skyliner 日暮里首班已查證：05:25（官方，週日）；第二班 05:46</label>
     <input type="checkbox" id="d4c6"><label for="d4c6">準備 NT$1,300 剛好零錢給接送司機</label>
     <input type="checkbox" id="d4c5"><label for="d4c5">出發前一個月（2026/12/19 前後）重新確認以上時間</label>
   </div>
