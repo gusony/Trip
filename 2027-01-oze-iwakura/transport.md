@@ -54,7 +54,8 @@
 
 ### 購票教學（官方繁中）
 
-- [N'EX 購票方式](https://www.jreast.co.jp/tc/multi/nex/tickets/)
+- [N'EX 購票方式（英文）](https://www.jreast.co.jp/en/multi/nex/tickets/)
+- [JR 東日本 乘車指南（繁中 PDF）](https://www.jreast.co.jp/tc/downloads/pdf/jr-east_guide_tc.pdf)
 - [Skyliner 購票指南](https://www.keisei.co.jp/keisei/tetudou/skyliner/tc/skyliner/purchase.php)
 - [Skyliner e-ticket](https://www.keisei.co.jp/keisei/tetudou/skyliner/e-ticket/zht/ticket/skyliner-ticket/index.php)
 - [日暮里站轉乘說明](https://www.keisei.co.jp/keisei/tetudou/skyliner/tc/traffic/nippori_transfer.php)
