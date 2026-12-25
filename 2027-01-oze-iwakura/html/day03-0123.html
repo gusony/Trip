@@ -71,6 +71,7 @@ a{text-decoration:none;color:inherit}
     <a href="../../index.html" class="nav-pill" style="flex-shrink:0;padding:4px 10px;font-size:14px">🏠</a><span style="color:#CBD5E1;flex-shrink:0;padding:0 2px">·</span><span class="nav-logo">⛷️ 尾瀬岩鞍</span>
     <span class="nav-dot">·</span>
     <a href="index.html" class="nav-pill">總覽</a>
+    <a href="reminders.html" class="nav-pill" style="color:#DC2626;font-weight:600">⏰ 提醒</a>
     <a href="day01-0119.html" class="nav-pill">1/19</a>
     <a href="day02-0120.html" class="nav-pill">1/20–22</a>
     <a href="day03-0123.html" class="nav-pill active">1/23</a>
@@ -82,26 +83,36 @@ a{text-decoration:none;color:inherit}
   <div class="hero-inner">
     <div class="day-badge">Day 5 · 1/23（六）</div>
     <div class="hero-title">雪場 → 新宿 → 日暮里</div>
-    <div class="hero-sub">雪場直達巴士 → 新宿 → 地鐵 → APA Hotel TKP Nippori Ekimae</div>
+    <div class="hero-sub">雪場巴士 → 新宿 → JR 山手線 → APA Hotel TKP Nippori Ekimae</div>
   </div>
 </div>
 
 <div class="content">
 
   <div class="alert-w">
-    <strong>巴士與轉乘時間需確認</strong>
-    雪場直達巴士的出發站點與發車時間待確認。巴士抵達新宿的時間，需要和前往日暮里的地鐵轉乘時間一起檢查。
+    <strong>雪場巴士還沒訂</strong>
+    主揪還在觀望雪況。訂好後補上車點、發車時間和抵達新宿的時間。
   </div>
 
   <div class="sec-label">時間軸</div>
   <div class="tl">
 
     <div class="tl-item">
+      <span class="tl-time">09:00 前</span>
+      <span class="tl-dot key"></span>
+      <div class="tl-card">
+        <div class="tl-title">ロッジ岩鞍やまと 退房</div>
+        <div class="tl-sub">行李可以寄放在旅館，到雪場營業結束</div>
+        <div class="tl-est">濕的雪具先用垃圾袋裝好</div>
+      </div>
+    </div>
+
+    <div class="tl-item">
       <span class="tl-time">時間待定</span>
       <span class="tl-dot key"></span>
       <div class="tl-card">
-        <div class="tl-title">尾瀬岩鞍 退房，搭雪場直達巴士前往新宿</div>
-        <div class="tl-sub">巴士發車時間與站點待確認</div>
+        <div class="tl-title">搭雪場巴士前往新宿</div>
+        <div class="tl-sub">上車點等主揪訂</div>
         <span class="tl-wait">發車時間待確認</span>
       </div>
     </div>
@@ -120,9 +131,9 @@ a{text-decoration:none;color:inherit}
       <span class="tl-time">約 —</span>
       <span class="tl-dot"></span>
       <div class="tl-card">
-        <div class="tl-title">地鐵轉乘前往日暮里</div>
+        <div class="tl-title">搭 JR 山手線前往日暮里</div>
         <div class="tl-sub">新宿 → 日暮里</div>
-        <div class="tl-est">路線與轉乘時間待查</div>
+        <div class="tl-est">約 25 分</div>
       </div>
     </div>
 
@@ -140,9 +151,9 @@ a{text-decoration:none;color:inherit}
 
   <div class="sec-label">出發前確認</div>
   <div class="check-list">
-    <input type="checkbox" id="d3c1"><label for="d3c1">雪場直達巴士的出發站點與發車時間（新宿）</label>
-    <input type="checkbox" id="d3c2"><label for="d3c2">巴士抵達新宿時間與地鐵轉乘時間</label>
-    <input type="checkbox" id="d3c4"><label for="d3c4">確認隔天 1/24 的 Skyliner 首班車時間（日暮里出發）</label>
+    <input type="checkbox" id="d3c1"><label for="d3c1">雪場巴士的上車點與發車時間（等主揪訂）</label>
+    <input type="checkbox" id="d3c2"><label for="d3c2">巴士抵達新宿的時間</label>
+    <input type="checkbox" id="d3c4"><label for="d3c4">睡前先買好 1/24 05:25 的 Skyliner（日暮里首班）</label>
   </div>
 
   <div class="bnav">
@@ -156,10 +167,10 @@ a{text-decoration:none;color:inherit}
 document.querySelectorAll('input[type=checkbox]').forEach(function(cb){
   var k = 'oze_d03_' + cb.id;
   try {
-    if (localStorage.getItem(k)) cb.checked = true;
+    var v = localStorage.getItem(k);
+    if (v) cb.checked = v === '1';
     cb.addEventListener('change', function(){
-      if (cb.checked) localStorage.setItem(k, '1');
-      else localStorage.removeItem(k);
+      localStorage.setItem(k, cb.checked ? '1' : '0');
     });
   } catch (e) {}
 });

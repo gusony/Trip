@@ -44,6 +44,14 @@ a{text-decoration:none;color:inherit}
 .tag{font-size:11px;padding:3px 9px;border-radius:99px;font-weight:500;background:#F1F5F9;color:#475569;white-space:nowrap}
 .tag-wait{background:#FFF7ED;color:#C2410C}
 
+/* LODGE */
+.info{background:#fff;border:1px solid #E2E8F0;border-radius:16px;padding:4px 16px}
+.info table{width:100%;border-collapse:collapse;font-size:14px;color:#334155}
+.info th,.info td{padding:11px 0;border-bottom:1px solid #F1F5F9;text-align:left;vertical-align:top}
+.info tr:last-child th,.info tr:last-child td{border-bottom:none}
+.info th{width:46px;font-weight:600;color:#0F172A;white-space:nowrap}
+.info a{color:#0369A1;font-weight:500;text-decoration:underline}
+
 /* CHECKLIST */
 .check-list{background:#fff;border-radius:16px;border:1px solid #E2E8F0;overflow:hidden}
 .check-list input[type=checkbox]{display:none}
@@ -71,6 +79,7 @@ a{text-decoration:none;color:inherit}
     <a href="../../index.html" class="nav-pill" style="flex-shrink:0;padding:4px 10px;font-size:14px">🏠</a><span style="color:#CBD5E1;flex-shrink:0;padding:0 2px">·</span><span class="nav-logo">⛷️ 尾瀬岩鞍</span>
     <span class="nav-dot">·</span>
     <a href="index.html" class="nav-pill">總覽</a>
+    <a href="reminders.html" class="nav-pill" style="color:#DC2626;font-weight:600">⏰ 提醒</a>
     <a href="day01-0119.html" class="nav-pill">1/19</a>
     <a href="day02-0120.html" class="nav-pill active">1/20–22</a>
     <a href="day03-0123.html" class="nav-pill">1/23</a>
@@ -82,15 +91,37 @@ a{text-decoration:none;color:inherit}
   <div class="hero-inner">
     <div class="day-badge">Day 2–4 · 1/20–1/22</div>
     <div class="hero-title">尾瀬岩鞍 · 滑雪日</div>
-    <div class="hero-sub">1/20 早上新宿搭巴士出發 · 雪場住宿 3 晚 · 滑三天 · 雪票現場買</div>
+    <div class="hero-sub">1/20 早上新宿搭巴士出發 · 住 ロッジ岩鞍やまと 3 晚 · 雪票現場買</div>
   </div>
 </div>
 
 <div class="content">
 
   <div class="alert-w">
-    <strong>雪場住宿尚未確認</strong>
-    尾瀬岩鞍住宿、入住與退房時間、1/20 巴士班次，都還在待確認。
+    <strong>雪場巴士還沒訂</strong>
+    主揪還在觀望雪況。1/20 巴士的班次和上車點都還待確認。
+  </div>
+
+  <div class="alert-w">
+    <strong>最晚 1/12 決定去不去：沒雪也照收取消費</strong>
+    1/13 起取消就要收費。片品村只要有雪場能滑（包括丸沼高原），旅館就算正常營業。
+  </div>
+
+  <div class="sec-label" id="lodge" style="scroll-margin-top:64px">住宿 · ロッジ岩鞍やまと（官網資訊，2026/12/25 查）</div>
+  <div class="info">
+    <table>
+      <tr><th>入住</th><td>1/20 早上 08:00 起可以先到：寄行李、付住宿費、拿「宿泊証明書」（買雪票有折扣）。<b>11:00 起進房間</b>。</td></tr>
+      <tr><th>退房</th><td>1/23 <b>早上 09:00 前</b>。行李可以寄放到雪場營業結束。</td></tr>
+      <tr><th>付款</th><td><b>以現金為主</b>。刷卡、PayPay、Alipay 要加 4%，有些方案只收現金。</td></tr>
+      <tr><th>訂金</th><td>海外客人「人數 × 晚數」滿 10 要先匯訂金，<b>入帳才算訂到</b>。我們是 5 人 × 3 晚 = 15，要問主揪匯了沒。</td></tr>
+      <tr><th>取消</th><td>1/12 以前：不收<br>1/13–1/16：住宿費的 30%<br>1/17–1/18：50%<br>1/19：80%<br>1/20 當天或沒聯絡：100%<br>取消和改人數只能打電話。人數變少也可能要收。連住 3 晚以上可能另有規定，以主揪手上的為準。</td></tr>
+      <tr><th>吃飯</th><td>早餐 07:00 起，晚餐 17:30–18:30 在食堂點餐，不用預約。房價通常不含晚餐，含哪幾餐問主揪。</td></tr>
+      <tr><th>泡湯</th><td>旅館的浴室不大。溫泉在正對面的 岩鞍リゾートホテル，走路約 30 秒，要付費。退房後洗澡也是去那裡。</td></tr>
+      <tr><th>要帶</th><td>毛巾、浴巾。租得到，但數量有限。牙刷可以跟櫃檯要，免費。</td></tr>
+      <tr><th>地址</th><td>〒378-0412 群馬県利根郡片品村土出2609，岩鞍纜車站正對面</td></tr>
+      <tr><th>電話</th><td><a href="tel:+81278587474">0278-58-7474</a>（日本時間 09:00–21:00），沒有會說英文的員工</td></tr>
+      <tr><th>來源</th><td><a href="https://oze-yamato.com/%e5%ae%bf%e6%b3%8a%e4%ba%88%e7%b4%84%e3%81%ae%e3%82%ad%e3%83%a3%e3%83%b3%e3%82%bb%e3%83%ab%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/" target="_blank" rel="noopener">取消規定</a> · <a href="https://oze-yamato.com/2026/10/18/%e3%82%a4%e3%83%b3%e3%83%90%e3%82%a6%e3%83%b3%e3%83%89%e3%81%ae%e3%81%8a%e5%ae%a2%e6%a7%98%e3%81%b8/" target="_blank" rel="noopener">海外客人須知</a> · <a href="https://oze-yamato.com/first-visit/" target="_blank" rel="noopener">入住須知</a> · <a href="https://oze-yamato.com/%e3%82%88%e3%81%8f%e3%81%82%e3%82%8b%e8%b3%aa%e5%95%8f/" target="_blank" rel="noopener">常見問題</a></td></tr>
+    </table>
   </div>
 
   <div class="sec-label">每日安排</div>
@@ -112,7 +143,7 @@ a{text-decoration:none;color:inherit}
     <div class="day-row">
       <div>
         <div class="day-row-title">1/22（五）</div>
-        <div class="day-row-sub">滑雪日（前一晚雪場住宿）</div>
+        <div class="day-row-sub">滑雪日</div>
       </div>
       <span class="tag tag-wait">待規劃</span>
     </div>
@@ -120,12 +151,13 @@ a{text-decoration:none;color:inherit}
 
   <div class="sec-label">出發前待決定</div>
   <div class="check-list">
-    <input type="checkbox" id="d2c7"><label for="d2c7">1/20 早上新宿出發的巴士訂位（班次、上車點）</label>
-    <input type="checkbox" id="d2c1"><label for="d2c1">尾瀬岩鞍住宿訂房狀態與入住時間</label>
-    <input type="checkbox" id="d2c2"><label for="d2c2">雪具：租借或自備，以及雪場的租借店</label>
+    <input type="checkbox" id="d2c7"><label for="d2c7">1/20 早上新宿出發的巴士：等主揪訂（班次、上車點）</label>
+    <input type="checkbox" id="d2c8"><label for="d2c8">問主揪：旅館訂金匯了沒、訂的方案含哪幾餐</label>
+    <input type="checkbox" id="d2c1" checked><label for="d2c1">ロッジ岩鞍やまと 已查證：11:00 起進房，09:00 前退房（官網）</label>
+    <input type="checkbox" id="d2c2" checked><label for="d2c2">雪具自備（腳繩、安全帽、板鎖都有了）</label>
     <input type="checkbox" id="d2c3"><label for="d2c3">滑雪教練：尋找中，沒找到就不上課</label>
     <input type="checkbox" id="d2c5"><label for="d2c5">每日滑雪強度，以及是否排自由日</label>
-    <input type="checkbox" id="d2c6"><label for="d2c6">晚餐與晚間活動（溫泉、居酒屋）</label>
+    <input type="checkbox" id="d2c6"><label for="d2c6">晚餐與晚間活動（旅館食堂、對面飯店的溫泉、居酒屋）</label>
   </div>
 
   <div class="bnav">
@@ -139,10 +171,10 @@ a{text-decoration:none;color:inherit}
 document.querySelectorAll('input[type=checkbox]').forEach(function(cb){
   var k = 'oze_d02_' + cb.id;
   try {
-    if (localStorage.getItem(k)) cb.checked = true;
+    var v = localStorage.getItem(k);
+    if (v) cb.checked = v === '1';
     cb.addEventListener('change', function(){
-      if (cb.checked) localStorage.setItem(k, '1');
-      else localStorage.removeItem(k);
+      localStorage.setItem(k, cb.checked ? '1' : '0');
     });
   } catch (e) {}
 });

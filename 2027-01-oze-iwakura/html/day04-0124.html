@@ -91,6 +91,7 @@ a{text-decoration:none;color:inherit}
     <a href="../../index.html" class="nav-pill" style="flex-shrink:0;padding:4px 10px;font-size:14px">🏠</a><span style="color:#CBD5E1;flex-shrink:0;padding:0 2px">·</span><span class="nav-logo">⛷️ 尾瀬岩鞍</span>
     <span class="nav-dot">·</span>
     <a href="index.html" class="nav-pill">總覽</a>
+    <a href="reminders.html" class="nav-pill" style="color:#DC2626;font-weight:600">⏰ 提醒</a>
     <a href="day01-0119.html" class="nav-pill">1/19</a>
     <a href="day02-0120.html" class="nav-pill">1/20–22</a>
     <a href="day03-0123.html" class="nav-pill">1/23</a>
@@ -110,7 +111,7 @@ a{text-decoration:none;color:inherit}
 
   <div class="alert-w">
     <strong>GK13 起飛時間與航廈需確認</strong>
-    08:30 來自 AeroRoutes 的新班表（2026/12/26 起），多數時刻表寫 09:15。航廈來源有 T2 與 T3 兩種說法。出發前一個月請再確認一次。
+    08:30 來自 AeroRoutes 的新班表（2026/12/26 起），多數時刻表寫 09:15。航廈來源有 T2 與 T3 兩種說法。出發前請看一次訂位確認信。
   </div>
 
   <div class="sec-label">去機場方案</div>
@@ -130,16 +131,12 @@ a{text-decoration:none;color:inherit}
       <tr><td>05:46</td><td>06:22</td></tr>
       <tr><td>06:06</td><td>06:42</td></tr>
       <tr><td>06:25</td><td>07:01</td></tr>
-      <tr><td>06:46</td><td>07:22</td></tr>
-      <tr><td>07:05</td><td>07:41</td></tr>
     </table>
     <div class="tl-est">實際要搭哪班，看 GK13 是 08:30 還是 09:15（待確認），以及報到櫃檯截止時間。</div>
   </div>
 
   <div class="sec-label">現場購票教學（官方繁中）</div>
   <div class="links">
-    <a href="https://www.jreast.co.jp/en/multi/nex/tickets/" target="_blank" rel="noopener">N'EX 購票方式（JR 東日本官網，英文）<small>官方沒有找到繁中版的 N'EX 購票頁；座席未指定券可坐空位</small></a>
-    <a href="https://www.jreast.co.jp/tc/downloads/pdf/jr-east_guide_tc.pdf" target="_blank" rel="noopener">JR 東日本 乘車指南（繁中 PDF）<small>含指定席券售票機操作說明；售票機有繁中介面，成田機場站營業約 06:30–21:45</small></a>
     <a href="https://www.keisei.co.jp/keisei/tetudou/skyliner/tc/skyliner/purchase.php" target="_blank" rel="noopener">Skyliner 購票指南（京成電鐵，繁中）<small>窗口與自動售票機皆可刷卡；日暮里～成田機場票價 ¥1,280 ＋ Liner 費 ¥1,300</small></a>
     <a href="https://www.keisei.co.jp/keisei/tetudou/skyliner/e-ticket/zht/ticket/skyliner-ticket/index.php" target="_blank" rel="noopener">Skyliner e-ticket 線上購票（繁中）<small>只能買到 30 天內的日期</small></a>
     <a href="https://www.keisei.co.jp/keisei/tetudou/skyliner/tc/traffic/nippori_transfer.php" target="_blank" rel="noopener">日暮里站京成 ⇄ JR 轉乘說明（繁中）</a>
@@ -194,8 +191,8 @@ a{text-decoration:none;color:inherit}
       <div class="tl-card">
         <div class="tl-title">抵達桃園國際機場（TPE）</div>
         <div class="tl-sub">到達時間依起飛時間變動</div>
-        <div class="tl-est">航廈待確認（來源寫 T1）</div>
-        <div class="tl-est">🚗 11:50 T1 接送 · 給司機 NT$1,300 現金（備剛好零錢）</div>
+        <div class="tl-est">🚗 接送約在 T1 · 車行會看實際落地時間 · 車資付現金，備剛好零錢</div>
+        <div class="tl-est">桃園的航廈以訂位確認信為準</div>
       </div>
     </div>
 
@@ -206,8 +203,8 @@ a{text-decoration:none;color:inherit}
     <input type="checkbox" id="d4c1"><label for="d4c1">確認 GK13 起飛時間（08:30 或 09:15）</label>
     <input type="checkbox" id="d4c2"><label for="d4c2">確認 GK13 在成田的航廈（T2 或 T3）與報到時間規定</label>
     <input type="checkbox" id="d4c3" checked><label for="d4c3">Skyliner 日暮里首班已查證：05:25（官方，週日）；第二班 05:46</label>
-    <input type="checkbox" id="d4c6"><label for="d4c6">準備 NT$1,300 剛好零錢給接送司機</label>
-    <input type="checkbox" id="d4c5"><label for="d4c5">出發前一個月（2026/12/19 前後）重新確認以上時間</label>
+    <input type="checkbox" id="d4c6"><label for="d4c6">準備剛好零錢給接送司機</label>
+    <input type="checkbox" id="d4c5"><label for="d4c5">出發前重新確認以上時間</label>
   </div>
 
   <div class="bnav">
@@ -221,10 +218,10 @@ a{text-decoration:none;color:inherit}
 document.querySelectorAll('input[type=checkbox]').forEach(function(cb){
   var k = 'oze_d04_' + cb.id;
   try {
-    if (localStorage.getItem(k)) cb.checked = true;
+    var v = localStorage.getItem(k);
+    if (v) cb.checked = v === '1';
     cb.addEventListener('change', function(){
-      if (cb.checked) localStorage.setItem(k, '1');
-      else localStorage.removeItem(k);
+      localStorage.setItem(k, cb.checked ? '1' : '0');
     });
   } catch (e) {}
 });
