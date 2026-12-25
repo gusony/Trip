@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OZE2027//Trip Reminders//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:尾瀬岩鞍滑雪 2027
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:d6-car@oze2027.trip
+DTSTAMP:20261225T000000Z
+SEQUENCE:2026122502
+DTSTART:20270124T035000Z
+DTEND:20270124T045000Z
+SUMMARY:🚗 桃園 T1 接送回家
+LOCATION:Taoyuan International Airport Terminal 1
+DESCRIPTION:【台灣 1/24（日）11:50】\n\n車行會看實際落地時
+ 間，不用自己算。\n\n車資付現金給司機，備剛好零錢。\
+ n\n📍 地圖：https://www.google.com/maps/search/?api=1&query=Taoyuan%2
+ 0International%20Airport%20Terminal%201
+URL:https://www.google.com/maps/search/?api=1&query=Taoyuan%20International
+ %20Airport%20Terminal%201
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:桃園 T1 接送回家
+END:VALARM
+END:VEVENT
+END:VCALENDAR

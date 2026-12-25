@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OZE2027//Trip Reminders//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:尾瀬岩鞍滑雪 2027
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:d5-night@oze2027.trip
+DTSTAMP:20261225T000000Z
+SEQUENCE:2026122502
+DTSTART:20270123T123000Z
+DTEND:20270123T130000Z
+SUMMARY:🌙 睡前：買好明早 05:25 的 Skyliner
+LOCATION:APA Hotel TKP Nippori Ekimae\, 5-52-9 Higashi-Nippori\, Arakawa\, 
+ Tokyo
+DESCRIPTION:【日本 1/23（六）21:30】\n\n在日暮里站售票處或
+ 自動售票機買，也可以用官網 e-ticket。\n\n行李今晚收好
+ 。手機另外設 04:30 的鬧鐘。\n\n📍 地圖：https://www.google.
+ com/maps/search/?api=1&query=APA%20Hotel%20TKP%20Nippori%20Ekimae%2C%205-5
+ 2-9%20Higashi-Nippori%2C%20Arakawa%2C%20Tokyo\n\n🔗 官網：https://www
+ .keisei.co.jp/keisei/tetudou/skyliner/e-ticket/zht/ticket/skyliner-ticket/
+ index.php
+URL:https://www.google.com/maps/search/?api=1&query=APA%20Hotel%20TKP%20Nip
+ pori%20Ekimae%2C%205-52-9%20Higashi-Nippori%2C%20Arakawa%2C%20Tokyo
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:睡前：買好明早 05:25 的 Skyliner
+END:VALARM
+END:VEVENT
+END:VCALENDAR

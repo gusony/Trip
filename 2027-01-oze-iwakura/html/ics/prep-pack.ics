@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OZE2027//Trip Reminders//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:尾瀬岩鞍滑雪 2027
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:prep-pack@oze2027.trip
+DTSTAMP:20261225T000000Z
+SEQUENCE:2026122502
+DTSTART:20270118T120000Z
+DTEND:20270118T130000Z
+SUMMARY:🎒 打包：垃圾袋、毛巾記得放進去
+DESCRIPTION:【台灣 1/18（一）20:00】\n\n已經有：腳繩、安全
+ 帽、板鎖。\n還沒帶：垃圾袋（回程裝濕的雪具）、毛巾
+ 和浴巾（旅館請客人自備，租得到但數量有限）。\n不帶
+ ：雪蠟、防水噴霧。能少帶就少帶。\n\n現金：兩趟接送
+ 的車資備剛好零錢，日圓帶夠住宿費和旅館晚餐（住宿
+ 刷卡要加 4%，晚餐通常另計）。\n\n順便看一次 GK13 訂位
+ 確認信：起飛 08:30 還是 09:15，航廈 T2 還是 T3。
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:打包：垃圾袋、毛巾記得放進去
+END:VALARM
+END:VEVENT
+END:VCALENDAR

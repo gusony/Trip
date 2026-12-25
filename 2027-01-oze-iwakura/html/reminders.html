@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>⏰ 提醒與行事曆 · 尾瀬岩鞍 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',-apple-system,'PingFang TC',sans-serif;background:#F0F4F8;color:#0F172A;font-size:16px;line-height:1.6;min-height:100vh}
+a{text-decoration:none;color:inherit}
+
+/* NAV */
+.nav{background:#fff;border-bottom:1px solid #E2E8F0;position:sticky;top:0;z-index:100;padding:0 20px}
+.nav-inner{max-width:960px;margin:0 auto;display:flex;align-items:center;height:52px;gap:6px;overflow-x:auto;scrollbar-width:none}
+.nav-inner::-webkit-scrollbar{display:none}
+.nav-logo{font-size:15px;font-weight:700;color:#0F172A;flex-shrink:0;margin-right:4px}
+.nav-dot{color:#CBD5E1;flex-shrink:0}
+.nav-pill{flex-shrink:0;padding:5px 12px;border-radius:99px;font-size:13px;font-weight:500;color:#64748B;transition:all 150ms}
+.nav-pill:hover{background:#F1F5F9}
+.nav-pill.active{background:#DC2626;color:#fff}
+
+/* HERO ＋ 一鍵匯入 */
+.hero{background:linear-gradient(135deg,#0c4a6e 0%,#0369a1 50%,#4338ca 100%);color:#fff;padding:36px 20px 32px}
+.hero-inner{max-width:960px;margin:0 auto}
+.hero-title{font-size:28px;font-weight:700;line-height:1.25;margin-bottom:8px}
+.hero-sub{font-size:14px;color:rgba(255,255,255,.8);margin-bottom:18px}
+.import-box{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:16px;padding:16px}
+.btn-import{display:flex;align-items:center;justify-content:center;gap:9px;background:#fff;color:#0369a1;border-radius:12px;padding:15px 18px;font-size:16px;font-weight:700;box-shadow:0 2px 10px rgba(0,0,0,.14)}
+.import-sub{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.btn-sub{flex:1;min-width:130px;text-align:center;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:10px;padding:9px 10px;font-size:13px;font-weight:600}
+.btn-sub:hover{background:rgba(255,255,255,.26)}
+.import-hint{font-size:12.5px;color:rgba(255,255,255,.85);margin-top:12px;line-height:1.6}
+
+/* CONTENT */
+.content{max-width:960px;margin:0 auto;padding:20px 16px 60px}
+.sec-label{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#94A3B8;margin:24px 0 12px 2px}
+.alert-w{background:#FFF7ED;border:1px solid #FED7AA;border-radius:14px;padding:14px 16px;margin-bottom:12px;font-size:14px;color:#78350F;line-height:1.5}
+.alert-w strong{display:block;color:#C2410C;font-weight:600;margin-bottom:3px}
+
+/* 日期區塊：點一行展開細節 */
+.dayblk{background:#fff;border:1px solid #E2E8F0;border-radius:16px;margin-bottom:10px;overflow:hidden}
+.day-hd{display:flex;align-items:center;gap:10px;padding:10px 15px;background:#F8FAFC;border-bottom:1px solid #E2E8F0;font-size:14px;font-weight:700}
+.day-n{background:#0369a1;color:#fff;border-radius:8px;font-size:12px;padding:3px 9px}
+.item+.item{border-top:1px solid #F1F5F9}
+.item summary{display:flex;align-items:flex-start;gap:9px;padding:11px 15px;cursor:pointer;list-style:none;font-size:14px;font-weight:600}
+.item summary::-webkit-details-marker{display:none}
+.item summary:hover{background:#F8FAFC}
+.item summary::after{content:'▸';margin-left:auto;color:#CBD5E1}
+.item[open] summary::after{transform:rotate(90deg)}
+.t{flex-shrink:0;width:42px;color:#64748B;font-variant-numeric:tabular-nums}
+.hard .t{color:#DC2626}
+.detail{padding:0 15px 14px 66px;font-size:13.5px;color:#475569}
+.when{font-size:12px;font-weight:600;color:#64748B;margin-bottom:6px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.acts a{border:1px solid #BAE6FD;background:#F0F9FF;color:#0369A1;border-radius:9px;padding:6px 11px;font-size:12.5px;font-weight:600}
+
+/* BOTTOM NAV */
+.bnav{margin:24px auto 0;display:flex;justify-content:space-between;gap:10px}
+.bnav a{flex:1;padding:12px 14px;border-radius:12px;background:#fff;border:1px solid #E2E8F0;font-size:13px;font-weight:500;color:#475569}
+.bnav a.next{background:#0EA5E9;border-color:#0EA5E9;color:#fff;text-align:right}
+@media(max-width:480px){.detail{padding-left:15px}}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="../../index.html" class="nav-pill" style="flex-shrink:0;padding:4px 10px;font-size:14px">🏠</a><span style="color:#CBD5E1;flex-shrink:0;padding:0 2px">·</span><span class="nav-logo">⛷️ 尾瀬岩鞍</span>
+    <span class="nav-dot">·</span>
+    <a href="index.html" class="nav-pill">總覽</a>
+    <a href="reminders.html" class="nav-pill active">⏰ 提醒</a>
+    <a href="day01-0119.html" class="nav-pill">1/19</a>
+    <a href="day02-0120.html" class="nav-pill">1/20–22</a>
+    <a href="day03-0123.html" class="nav-pill">1/23</a>
+    <a href="day04-0124.html" class="nav-pill">1/24</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-title">⏰ 提醒與行事曆</div>
+    <div class="hero-sub">按一次，把出發前要辦的事和整趟行程匯進手機行事曆，時間到會跳提醒。</div>
+    <div class="import-box">
+      <a class="btn-import" href="ics/all.ics"><span style="font-size:20px">📥</span>一鍵匯入全部到行事曆</a>
+      <div class="import-sub">
+        <a class="btn-sub" href="ics/pre.ics">🎒 只匯入「出發前」</a>
+        <a class="btn-sub" href="ics/post.ics">🏂 只匯入「出發後」</a>
+      </div>
+      <div class="import-hint">
+        📱 iPhone 會跳出「加入全部」；Android 用 Google 日曆開啟。匯入後點開任一筆，確認有帶提醒。<br>
+        🕐 人在台灣時，日本的行程會顯示早 1 小時，到日本後自動對上。標題裡寫的都是當地時間。
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="content">
+
+  <div class="alert-w">
+    <strong>雪場巴士還沒有時間</strong>
+    1/20 和 1/23 的巴士先用「整天」佔位。主揪訂好、這一頁補上時間後，再匯入一次，新的會蓋掉舊的（多數行事曆 App 的行為）。
+  </div>
+
+  <div class="sec-label">出發前 · 台灣時間</div>
+  <div id="pre"></div>
+
+  <div class="sec-label">出發後 · 當地時間</div>
+  <div id="post"></div>
+
+  <div class="bnav">
+    <a href="index.html">← 總覽</a>
+    <a href="day01-0119.html" class="next">1/19 →</a>
+  </div>
+
+</div>
+
+<script>
+// 改這裡之後要跑一次 node build-ics.js，.ics 才會跟著更新。
+// start：當地時間＋時區（台灣 +08:00、日本 +09:00）。整天的事件只寫日期，用 days 代替 min。
+// min：長度（分）。alarm：提前幾分鐘多提醒一次；開始當下一定會提醒。hard：錯過就來不及。
+var START = '2027-01-19';
+var EVENTS = [
+  // ── 出發前 ──
+  {id:'prep-boardbag', icon:'✉️', name:'寄信給長榮再確認：雪板袋不會額外收費', start:'2027-01-05T20:00+08:00', min:30,
+   desc:'出發前兩週寄，留時間等回信。\n\n寄給長榮，不是紐航。紐航回過信：這班報到在長榮，請問長榮。\n\n信裡寫清楚：\n· 去程 NZ4932（長榮 BR196 執飛），託運一個雪板袋\n· 板袋的長寬高和重量\n· 請對方明確回覆會不會加收費用\n\n回信截圖存手機，報到時可以給櫃檯看。'},
+
+  {id:'prep-group', icon:'💬', name:'問主揪：去不去、巴士、旅館訂金', start:'2027-01-11T20:00+08:00', min:30, hard:true,
+   link:'https://oze-yamato.com/%e5%ae%bf%e6%b3%8a%e4%ba%88%e7%b4%84%e3%81%ae%e3%82%ad%e3%83%a3%e3%83%b3%e3%82%bb%e3%83%ab%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/',
+   desc:'明天 1/12 是 ロッジ岩鞍やまと 免費取消的最後一天。1/13 起收住宿費的 30%，沒雪也照收。\n\n今晚問到這四件事：\n· 確定去尾瀬岩鞍，還是換雪場\n· 去程（1/20 早上）和回程（1/23）巴士的上車點、時間\n· 旅館訂金匯了沒（5 人 × 3 晚，滿 10 就要先匯，入帳才算訂到）\n· 訂的方案含哪幾餐\n\n要取消或改人數，請主揪在 1/12 台灣時間 20:00 前打 0278-58-7474，旅館不收 email。連住 3 晚以上可能另有規定，以主揪手上的為準。'},
+
+  {id:'prep-insurance', icon:'🛡️', name:'買保險（要保得到滑雪）', start:'2027-01-12T20:00+08:00', min:45,
+   desc:'出發前一週。\n\n挑保單先看這三項有沒有保：\n· 滑雪受傷\n· 救援和醫療運送\n· 海外突發疾病\n\n買好後把保單和海外急難電話存到手機，離線也能看。'},
+
+  {id:'prep-eva', icon:'📞', name:'打給長榮備註雪板袋（15:20 截止）', start:'2027-01-17T10:00+08:00', min:20, hard:true,
+   desc:'最晚今天 15:20 前（起飛 48 小時前）。\n\n長榮客服 +886-2-25011999。用訂位代號（見行程單）確認 NZ4932／BR196 的訂位，備註會託運一個板袋。'},
+
+  {id:'prep-vjw', icon:'📝', name:'填 Visit Japan Web', start:'2027-01-17T20:00+08:00', min:30,
+   link:'https://www.vjw.digital.go.jp/',
+   desc:'出發前兩天填好。\n\n先準備：\n· 護照\n· 去程航班 NZ4932（長榮 BR196 執飛）\n· 第一晚住宿：Shinjuku Washington Hotel，東京都新宿区西新宿 3-2-9\n\n填完把 QR code 截圖存手機。'},
+
+  {id:'prep-pack', icon:'🎒', name:'打包：垃圾袋、毛巾記得放進去', start:'2027-01-18T20:00+08:00', min:60,
+   desc:'已經有：腳繩、安全帽、板鎖。\n還沒帶：垃圾袋（回程裝濕的雪具）、毛巾和浴巾（旅館請客人自備，租得到但數量有限）。\n不帶：雪蠟、防水噴霧。能少帶就少帶。\n\n現金：兩趟接送的車資備剛好零錢，日圓帶夠住宿費和旅館晚餐（住宿刷卡要加 4%，晚餐通常另計）。\n\n順便看一次 GK13 訂位確認信：起飛 08:30 還是 09:15，航廈 T2 還是 T3。'},
+
+  // ── 出發後 ──
+  {id:'d1-checkin', icon:'🛄', name:'12:30 到桃園 T2，報到、託運雪板袋', start:'2027-01-19T12:30+08:00', min:120, alarm:120, hard:true,
+   map:'Taoyuan International Airport Terminal 2',
+   desc:'買的是 NZ4932，由長榮 BR196 執飛，到長榮櫃檯報到。\n\n車資付現金給司機，備剛好零錢。'},
+
+  {id:'d1-fly', icon:'✈️', name:'NZ4932 桃園 15:20 → 成田 19:20', start:'2027-01-19T15:20+08:00', min:180, alarm:60, hard:true,
+   map:'Taoyuan International Airport Terminal 2',
+   desc:'桃園 T2 → 成田 T1，長榮 BR196 執飛。19:20 是日本時間。\n\n入境、領完行李和雪板袋後，直接去 T1 地下的 JR 售票處。'},
+
+  {id:'d1-nex', icon:'🚄', name:'N\'EX 成田 T1 21:44 → 新宿 23:12（末班）', start:'2027-01-19T21:44+09:00', min:88, alarm:90, hard:true,
+   map:'Narita Airport Terminal 1 Station',
+   desc:'在 T1 地下 JR 售票處或指定席券售票機現場買票。\n\n· 入境快：改搭 20:44，22:09 到新宿\n· 錯過末班：搭 Skyliner 到日暮里，轉 JR 山手線。Skyliner T1 末班 23:00\n\n⚠️ 列車在東京站會分開，要坐「新宿行」的車廂。'},
+
+  {id:'d1-hotel', icon:'🏨', name:'入住 Shinjuku Washington Hotel', start:'2027-01-19T23:30+09:00', min:30,
+   map:'Shinjuku Washington Hotel, 3-2-9 Nishi-Shinjuku, Shinjuku, Tokyo',
+   desc:'住一晚。東京都新宿区西新宿 3-2-9。\n\n睡前看一次明早巴士的時間，設好鬧鐘，雪衣放在行李最上層。'},
+
+  {id:'d2-bus', icon:'🚌', name:'早上新宿搭雪場巴士（時間等主揪）', start:'2027-01-20', days:1,
+   desc:'主揪觀望雪況中，巴士還沒訂。訂好後補上車點和時間，再匯入一次。'},
+
+  {id:'d2-ski', icon:'🏂', name:'尾瀬岩鞍滑雪，住 ロッジ岩鞍やまと', start:'2027-01-20', days:3,
+   map:'ロッジ岩鞍やまと', link:'https://oze-yamato.com/',
+   desc:'1/20、1/21、1/22 住三晚，1/23 早上 09:00 前退房。\n\n· 08:00 起可以先到、寄行李，11:00 起進房間\n· 先跟旅館拿「宿泊証明書」，再去現場買雪票，有折扣\n· 住宿費付日圓現金\n· 晚餐 17:30–18:30 在旅館食堂點餐\n\n旅館電話 0278-58-7474。'},
+
+  {id:'d5-bus', icon:'🚌', name:'09:00 前退房，搭雪場巴士回新宿（巴士等主揪）', start:'2027-01-23', days:1,
+   desc:'早上 09:00 前退房，行李可以寄放在旅館，到雪場營業結束。\n\n濕的雪具用垃圾袋裝好再進行李。\n\n到新宿後搭 JR 山手線到日暮里，約 25 分。今晚住 APA Hotel TKP 日暮里駅前。'},
+
+  {id:'d5-night', icon:'🌙', name:'睡前：買好明早 05:25 的 Skyliner', start:'2027-01-23T21:30+09:00', min:30, hard:true,
+   map:'APA Hotel TKP Nippori Ekimae, 5-52-9 Higashi-Nippori, Arakawa, Tokyo',
+   link:'https://www.keisei.co.jp/keisei/tetudou/skyliner/e-ticket/zht/ticket/skyliner-ticket/index.php',
+   desc:'在日暮里站售票處或自動售票機買，也可以用官網 e-ticket。\n\n行李今晚收好。手機另外設 04:30 的鬧鐘。'},
+
+  {id:'d6-skyliner', icon:'🚄', name:'Skyliner 日暮里 05:25 → 成田 T2·3（首班）', start:'2027-01-24T05:25+09:00', min:36, alarm:55, hard:true,
+   map:'Keisei Nippori Station',
+   desc:'約 06:01 到空港第2ビル站（估）。\n\n04:30 起床，05:00 退房出門（估）。\n沒趕上就搭 05:46，再來是 06:06。'},
+
+  {id:'d6-fly', icon:'✈️', name:'捷星 GK13 成田 08:30 → 桃園', start:'2027-01-24T08:30+09:00', min:260, alarm:135, hard:true,
+   map:'Narita International Airport',
+   desc:'起飛 08:30 或 09:15、航廈 T2 或 T3，以訂位確認信為準。\n\n到機場先報到託運。已加購託運 40 kg 和超大行李 1 件。'},
+
+  {id:'d6-car', icon:'🚗', name:'桃園 T1 接送回家', start:'2027-01-24T11:50+08:00', min:60,
+   map:'Taoyuan International Airport Terminal 1',
+   desc:'車行會看實際落地時間，不用自己算。\n\n車資付現金給司機，備剛好零錢。'}
+];
+
+function md(d){ return +d.slice(5,7) + '/' + +d.slice(8,10) + '（' + '日一二三四五六'[new Date(d.slice(0,10)).getUTCDay()] + '）'; }
+function when(e){ return e.days ? md(e.start) + (e.days > 1 ? '起 ' + e.days + ' 天' : '整天') : (e.start.slice(-6) === '+09:00' ? '日本 ' : '台灣 ') + md(e.start) + e.start.slice(11,16); }
+function mapUrl(e){ return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(e.map); }
+
+/* ---------- 畫面 ---------- */
+function item(e){
+  var link = function(url, text){ return '<a href="' + url + '" target="_blank" rel="noopener">' + text + '</a>'; };
+  return '<details class="item' + (e.hard ? ' hard' : '') + '"><summary>' +
+      '<span class="t">' + (e.days ? '整天' : e.start.slice(11,16)) + '</span><span>' + e.icon + '</span><span>' + e.name + '</span></summary>' +
+    '<div class="detail"><div class="when">' + when(e) + (e.hard ? ' · ⚠️ 錯過就來不及' : '') + '</div>' +
+      e.desc.replace(/\n/g, '<br>') +
+      '<div class="acts"><a href="ics/' + e.id + '.ics">＋ 只加這一筆</a>' +
+        (e.map ? link(mapUrl(e), '📍 地圖') : '') + (e.link ? link(e.link, '🔗 官網') : '') +
+      '</div></div></details>';
+}
+
+function show(id, list){
+  var days = {};
+  list.forEach(function(e){ var d = e.start.slice(0,10); (days[d] = days[d] || []).push(e); });
+  document.getElementById(id).innerHTML = Object.keys(days).map(function(d){
+    var n = Math.round((Date.parse(d) - Date.parse(START)) / 864e5);
+    return '<div class="dayblk"><div class="day-hd"><span class="day-n">' + (n < 0 ? '前 ' + -n + ' 天' : 'Day ' + (n + 1)) + '</span>' + md(d) + '</div>' +
+      days[d].map(item).join('') + '</div>';
+  }).join('');
+}
+
+show('pre',  EVENTS.filter(function(e){ return e.start < START; }));
+show('post', EVENTS.filter(function(e){ return e.start >= START; }));
+</script>
+</body>
+</html>

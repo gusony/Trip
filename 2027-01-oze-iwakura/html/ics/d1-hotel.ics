@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OZE2027//Trip Reminders//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:尾瀬岩鞍滑雪 2027
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:d1-hotel@oze2027.trip
+DTSTAMP:20261225T000000Z
+SEQUENCE:2026122502
+DTSTART:20270119T143000Z
+DTEND:20270119T150000Z
+SUMMARY:🏨 入住 Shinjuku Washington Hotel
+LOCATION:Shinjuku Washington Hotel\, 3-2-9 Nishi-Shinjuku\, Shinjuku\, Toky
+ o
+DESCRIPTION:【日本 1/19（二）23:30】\n\n住一晚。東京都新宿
+ 区西新宿 3-2-9。\n\n睡前看一次明早巴士的時間，設好鬧
+ 鐘，雪衣放在行李最上層。\n\n📍 地圖：https://www.google.c
+ om/maps/search/?api=1&query=Shinjuku%20Washington%20Hotel%2C%203-2-9%20Nis
+ hi-Shinjuku%2C%20Shinjuku%2C%20Tokyo
+URL:https://www.google.com/maps/search/?api=1&query=Shinjuku%20Washington%2
+ 0Hotel%2C%203-2-9%20Nishi-Shinjuku%2C%20Shinjuku%2C%20Tokyo
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:入住 Shinjuku Washington Hotel
+END:VALARM
+END:VEVENT
+END:VCALENDAR

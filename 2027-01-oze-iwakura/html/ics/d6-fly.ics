@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OZE2027//Trip Reminders//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:尾瀬岩鞍滑雪 2027
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:d6-fly@oze2027.trip
+DTSTAMP:20261225T000000Z
+SEQUENCE:2026122502
+DTSTART:20270123T233000Z
+DTEND:20270124T035000Z
+SUMMARY:✈️ 捷星 GK13 成田 08:30 → 桃園
+LOCATION:Narita International Airport
+DESCRIPTION:【日本 1/24（日）08:30】\n\n起飛 08:30 或 09:15、航
+ 廈 T2 或 T3，以訂位確認信為準。\n\n到機場先報到託運。
+ 已加購託運 40 kg 和超大行李 1 件。\n\n📍 地圖：https://ww
+ w.google.com/maps/search/?api=1&query=Narita%20International%20Airport
+URL:https://www.google.com/maps/search/?api=1&query=Narita%20International%
+ 20Airport
+BEGIN:VALARM
+TRIGGER:-PT135M
+ACTION:DISPLAY
+DESCRIPTION:捷星 GK13 成田 08:30 → 桃園
+END:VALARM
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:捷星 GK13 成田 08:30 → 桃園
+END:VALARM
+END:VEVENT
+END:VCALENDAR

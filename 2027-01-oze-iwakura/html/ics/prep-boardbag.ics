@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OZE2027//Trip Reminders//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:尾瀬岩鞍滑雪 2027
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:prep-boardbag@oze2027.trip
+DTSTAMP:20261225T000000Z
+SEQUENCE:2026122502
+DTSTART:20270105T120000Z
+DTEND:20270105T123000Z
+SUMMARY:✉️ 寄信給長榮再確認：雪板袋不會額外收費
+DESCRIPTION:【台灣 1/5（二）20:00】\n\n出發前兩週寄，留時
+ 間等回信。\n\n寄給長榮，不是紐航。紐航回過信：這班
+ 報到在長榮，請問長榮。\n\n信裡寫清楚：\n· 去程 NZ4932
+ （長榮 BR196 執飛），託運一個雪板袋\n· 板袋的長寬高
+ 和重量\n· 請對方明確回覆會不會加收費用\n\n回信截圖
+ 存手機，報到時可以給櫃檯看。
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:寄信給長榮再確認：雪板袋不會額外收費
+END:VALARM
+END:VEVENT
+END:VCALENDAR

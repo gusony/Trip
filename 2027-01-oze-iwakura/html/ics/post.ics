@@ -1,0 +1,244 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OZE2027//Trip Reminders//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:尾瀬岩鞍滑雪 2027
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:d1-checkin@oze2027.trip
+DTSTAMP:20261225T000000Z
+SEQUENCE:2026122502
+DTSTART:20270119T043000Z
+DTEND:20270119T063000Z
+SUMMARY:🛄 12:30 到桃園 T2，報到、託運雪板袋
+LOCATION:Taoyuan International Airport Terminal 2
+DESCRIPTION:【台灣 1/19（二）12:30】\n\n買的是 NZ4932，由長榮
+  BR196 執飛，到長榮櫃檯報到。\n\n車資付現金給司機，備
+ 剛好零錢。\n\n📍 地圖：https://www.google.com/maps/search/?api=1
+ &query=Taoyuan%20International%20Airport%20Terminal%202
+URL:https://www.google.com/maps/search/?api=1&query=Taoyuan%20International
+ %20Airport%20Terminal%202
+BEGIN:VALARM
+TRIGGER:-PT120M
+ACTION:DISPLAY
+DESCRIPTION:12:30 到桃園 T2，報到、託運雪板袋
+END:VALARM
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:12:30 到桃園 T2，報到、託運雪板袋
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d1-fly@oze2027.trip
+DTSTAMP:20261225T000000Z
+SEQUENCE:2026122502
+DTSTART:20270119T072000Z
+DTEND:20270119T102000Z
+SUMMARY:✈️ NZ4932 桃園 15:20 → 成田 19:20
+LOCATION:Taoyuan International Airport Terminal 2
+DESCRIPTION:【台灣 1/19（二）15:20】\n\n桃園 T2 → 成田 T1，
+ 長榮 BR196 執飛。19:20 是日本時間。\n\n入境、領完行李和
+ 雪板袋後，直接去 T1 地下的 JR 售票處。\n\n📍 地圖：htt
+ ps://www.google.com/maps/search/?api=1&query=Taoyuan%20International%20Air
+ port%20Terminal%202
+URL:https://www.google.com/maps/search/?api=1&query=Taoyuan%20International
+ %20Airport%20Terminal%202
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:NZ4932 桃園 15:20 → 成田 19:20
+END:VALARM
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:NZ4932 桃園 15:20 → 成田 19:20
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d1-nex@oze2027.trip
+DTSTAMP:20261225T000000Z
+SEQUENCE:2026122502
+DTSTART:20270119T124400Z
+DTEND:20270119T141200Z
+SUMMARY:🚄 N'EX 成田 T1 21:44 → 新宿 23:12（末班）
+LOCATION:Narita Airport Terminal 1 Station
+DESCRIPTION:【日本 1/19（二）21:44】\n\n在 T1 地下 JR 售票處
+ 或指定席券售票機現場買票。\n\n· 入境快：改搭 20:44，2
+ 2:09 到新宿\n· 錯過末班：搭 Skyliner 到日暮里，轉 JR 山
+ 手線。Skyliner T1 末班 23:00\n\n⚠️ 列車在東京站會分開，
+ 要坐「新宿行」的車廂。\n\n📍 地圖：https://www.google.com/
+ maps/search/?api=1&query=Narita%20Airport%20Terminal%201%20Station
+URL:https://www.google.com/maps/search/?api=1&query=Narita%20Airport%20Term
+ inal%201%20Station
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:N'EX 成田 T1 21:44 → 新宿 23:12（末班）
+END:VALARM
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:N'EX 成田 T1 21:44 → 新宿 23:12（末班）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d1-hotel@oze2027.trip
+DTSTAMP:20261225T000000Z
+SEQUENCE:2026122502
+DTSTART:20270119T143000Z
+DTEND:20270119T150000Z
+SUMMARY:🏨 入住 Shinjuku Washington Hotel
+LOCATION:Shinjuku Washington Hotel\, 3-2-9 Nishi-Shinjuku\, Shinjuku\, Toky
+ o
+DESCRIPTION:【日本 1/19（二）23:30】\n\n住一晚。東京都新宿
+ 区西新宿 3-2-9。\n\n睡前看一次明早巴士的時間，設好鬧
+ 鐘，雪衣放在行李最上層。\n\n📍 地圖：https://www.google.c
+ om/maps/search/?api=1&query=Shinjuku%20Washington%20Hotel%2C%203-2-9%20Nis
+ hi-Shinjuku%2C%20Shinjuku%2C%20Tokyo
+URL:https://www.google.com/maps/search/?api=1&query=Shinjuku%20Washington%2
+ 0Hotel%2C%203-2-9%20Nishi-Shinjuku%2C%20Shinjuku%2C%20Tokyo
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:入住 Shinjuku Washington Hotel
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d2-bus@oze2027.trip
+DTSTAMP:20261225T000000Z
+SEQUENCE:2026122502
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:🚌 早上新宿搭雪場巴士（時間等主揪）
+DESCRIPTION:【1/20（三）整天】\n\n主揪觀望雪況中，巴士還
+ 沒訂。訂好後補上車點和時間，再匯入一次。
+END:VEVENT
+BEGIN:VEVENT
+UID:d2-ski@oze2027.trip
+DTSTAMP:20261225T000000Z
+SEQUENCE:2026122502
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270123
+SUMMARY:🏂 尾瀬岩鞍滑雪，住 ロッジ岩鞍やまと
+LOCATION:ロッジ岩鞍やまと
+DESCRIPTION:【1/20（三）起 3 天】\n\n1/20、1/21、1/22 住三晚，
+ 1/23 早上 09:00 前退房。\n\n· 08:00 起可以先到、寄行李，1
+ 1:00 起進房間\n· 先跟旅館拿「宿泊証明書」，再去現場
+ 買雪票，有折扣\n· 住宿費付日圓現金\n· 晚餐 17:30–18:3
+ 0 在旅館食堂點餐\n\n旅館電話 0278-58-7474。\n\n📍 地圖：h
+ ttps://www.google.com/maps/search/?api=1&query=%E3%83%AD%E3%83%83%E3%82%B8
+ %E5%B2%A9%E9%9E%8D%E3%82%84%E3%81%BE%E3%81%A8\n\n🔗 官網：https://oze
+ -yamato.com/
+URL:https://www.google.com/maps/search/?api=1&query=%E3%83%AD%E3%83%83%E3%8
+ 2%B8%E5%B2%A9%E9%9E%8D%E3%82%84%E3%81%BE%E3%81%A8
+END:VEVENT
+BEGIN:VEVENT
+UID:d5-bus@oze2027.trip
+DTSTAMP:20261225T000000Z
+SEQUENCE:2026122502
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:🚌 09:00 前退房，搭雪場巴士回新宿（巴士等主揪
+ ）
+DESCRIPTION:【1/23（六）整天】\n\n早上 09:00 前退房，行李可
+ 以寄放在旅館，到雪場營業結束。\n\n濕的雪具用垃圾袋
+ 裝好再進行李。\n\n到新宿後搭 JR 山手線到日暮里，約 25
+  分。今晚住 APA Hotel TKP 日暮里駅前。
+END:VEVENT
+BEGIN:VEVENT
+UID:d5-night@oze2027.trip
+DTSTAMP:20261225T000000Z
+SEQUENCE:2026122502
+DTSTART:20270123T123000Z
+DTEND:20270123T130000Z
+SUMMARY:🌙 睡前：買好明早 05:25 的 Skyliner
+LOCATION:APA Hotel TKP Nippori Ekimae\, 5-52-9 Higashi-Nippori\, Arakawa\, 
+ Tokyo
+DESCRIPTION:【日本 1/23（六）21:30】\n\n在日暮里站售票處或
+ 自動售票機買，也可以用官網 e-ticket。\n\n行李今晚收好
+ 。手機另外設 04:30 的鬧鐘。\n\n📍 地圖：https://www.google.
+ com/maps/search/?api=1&query=APA%20Hotel%20TKP%20Nippori%20Ekimae%2C%205-5
+ 2-9%20Higashi-Nippori%2C%20Arakawa%2C%20Tokyo\n\n🔗 官網：https://www
+ .keisei.co.jp/keisei/tetudou/skyliner/e-ticket/zht/ticket/skyliner-ticket/
+ index.php
+URL:https://www.google.com/maps/search/?api=1&query=APA%20Hotel%20TKP%20Nip
+ pori%20Ekimae%2C%205-52-9%20Higashi-Nippori%2C%20Arakawa%2C%20Tokyo
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:睡前：買好明早 05:25 的 Skyliner
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d6-skyliner@oze2027.trip
+DTSTAMP:20261225T000000Z
+SEQUENCE:2026122502
+DTSTART:20270123T202500Z
+DTEND:20270123T210100Z
+SUMMARY:🚄 Skyliner 日暮里 05:25 → 成田 T2·3（首班）
+LOCATION:Keisei Nippori Station
+DESCRIPTION:【日本 1/24（日）05:25】\n\n約 06:01 到空港第2ビ
+ ル站（估）。\n\n04:30 起床，05:00 退房出門（估）。\n沒
+ 趕上就搭 05:46，再來是 06:06。\n\n📍 地圖：https://www.googl
+ e.com/maps/search/?api=1&query=Keisei%20Nippori%20Station
+URL:https://www.google.com/maps/search/?api=1&query=Keisei%20Nippori%20Stat
+ ion
+BEGIN:VALARM
+TRIGGER:-PT55M
+ACTION:DISPLAY
+DESCRIPTION:Skyliner 日暮里 05:25 → 成田 T2·3（首班）
+END:VALARM
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Skyliner 日暮里 05:25 → 成田 T2·3（首班）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d6-fly@oze2027.trip
+DTSTAMP:20261225T000000Z
+SEQUENCE:2026122502
+DTSTART:20270123T233000Z
+DTEND:20270124T035000Z
+SUMMARY:✈️ 捷星 GK13 成田 08:30 → 桃園
+LOCATION:Narita International Airport
+DESCRIPTION:【日本 1/24（日）08:30】\n\n起飛 08:30 或 09:15、航
+ 廈 T2 或 T3，以訂位確認信為準。\n\n到機場先報到託運。
+ 已加購託運 40 kg 和超大行李 1 件。\n\n📍 地圖：https://ww
+ w.google.com/maps/search/?api=1&query=Narita%20International%20Airport
+URL:https://www.google.com/maps/search/?api=1&query=Narita%20International%
+ 20Airport
+BEGIN:VALARM
+TRIGGER:-PT135M
+ACTION:DISPLAY
+DESCRIPTION:捷星 GK13 成田 08:30 → 桃園
+END:VALARM
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:捷星 GK13 成田 08:30 → 桃園
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d6-car@oze2027.trip
+DTSTAMP:20261225T000000Z
+SEQUENCE:2026122502
+DTSTART:20270124T035000Z
+DTEND:20270124T045000Z
+SUMMARY:🚗 桃園 T1 接送回家
+LOCATION:Taoyuan International Airport Terminal 1
+DESCRIPTION:【台灣 1/24（日）11:50】\n\n車行會看實際落地時
+ 間，不用自己算。\n\n車資付現金給司機，備剛好零錢。\
+ n\n📍 地圖：https://www.google.com/maps/search/?api=1&query=Taoyuan%2
+ 0International%20Airport%20Terminal%201
+URL:https://www.google.com/maps/search/?api=1&query=Taoyuan%20International
+ %20Airport%20Terminal%201
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:桃園 T1 接送回家
+END:VALARM
+END:VEVENT
+END:VCALENDAR

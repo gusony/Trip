@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OZE2027//Trip Reminders//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:尾瀬岩鞍滑雪 2027
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:d1-nex@oze2027.trip
+DTSTAMP:20261225T000000Z
+SEQUENCE:2026122502
+DTSTART:20270119T124400Z
+DTEND:20270119T141200Z
+SUMMARY:🚄 N'EX 成田 T1 21:44 → 新宿 23:12（末班）
+LOCATION:Narita Airport Terminal 1 Station
+DESCRIPTION:【日本 1/19（二）21:44】\n\n在 T1 地下 JR 售票處
+ 或指定席券售票機現場買票。\n\n· 入境快：改搭 20:44，2
+ 2:09 到新宿\n· 錯過末班：搭 Skyliner 到日暮里，轉 JR 山
+ 手線。Skyliner T1 末班 23:00\n\n⚠️ 列車在東京站會分開，
+ 要坐「新宿行」的車廂。\n\n📍 地圖：https://www.google.com/
+ maps/search/?api=1&query=Narita%20Airport%20Terminal%201%20Station
+URL:https://www.google.com/maps/search/?api=1&query=Narita%20Airport%20Term
+ inal%201%20Station
+BEGIN:VALARM
+TRIGGER:-PT90M
+ACTION:DISPLAY
+DESCRIPTION:N'EX 成田 T1 21:44 → 新宿 23:12（末班）
+END:VALARM
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:N'EX 成田 T1 21:44 → 新宿 23:12（末班）
+END:VALARM
+END:VEVENT
+END:VCALENDAR

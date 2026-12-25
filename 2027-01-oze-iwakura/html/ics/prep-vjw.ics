@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OZE2027//Trip Reminders//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:尾瀬岩鞍滑雪 2027
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:prep-vjw@oze2027.trip
+DTSTAMP:20261225T000000Z
+SEQUENCE:2026122502
+DTSTART:20270117T120000Z
+DTEND:20270117T123000Z
+SUMMARY:📝 填 Visit Japan Web
+DESCRIPTION:【台灣 1/17（日）20:00】\n\n出發前兩天填好。\n\n
+ 先準備：\n· 護照\n· 去程航班 NZ4932（長榮 BR196 執飛）\n
+ · 第一晚住宿：Shinjuku Washington Hotel，東京都新宿区西新
+ 宿 3-2-9\n\n填完把 QR code 截圖存手機。\n\n🔗 官網：https:/
+ /www.vjw.digital.go.jp/
+URL:https://www.vjw.digital.go.jp/
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:填 Visit Japan Web
+END:VALARM
+END:VEVENT
+END:VCALENDAR

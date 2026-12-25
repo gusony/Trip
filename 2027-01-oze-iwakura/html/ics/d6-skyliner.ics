@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OZE2027//Trip Reminders//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:尾瀬岩鞍滑雪 2027
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:d6-skyliner@oze2027.trip
+DTSTAMP:20261225T000000Z
+SEQUENCE:2026122502
+DTSTART:20270123T202500Z
+DTEND:20270123T210100Z
+SUMMARY:🚄 Skyliner 日暮里 05:25 → 成田 T2·3（首班）
+LOCATION:Keisei Nippori Station
+DESCRIPTION:【日本 1/24（日）05:25】\n\n約 06:01 到空港第2ビ
+ ル站（估）。\n\n04:30 起床，05:00 退房出門（估）。\n沒
+ 趕上就搭 05:46，再來是 06:06。\n\n📍 地圖：https://www.googl
+ e.com/maps/search/?api=1&query=Keisei%20Nippori%20Station
+URL:https://www.google.com/maps/search/?api=1&query=Keisei%20Nippori%20Stat
+ ion
+BEGIN:VALARM
+TRIGGER:-PT55M
+ACTION:DISPLAY
+DESCRIPTION:Skyliner 日暮里 05:25 → 成田 T2·3（首班）
+END:VALARM
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Skyliner 日暮里 05:25 → 成田 T2·3（首班）
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,127 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OZE2027//Trip Reminders//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:尾瀬岩鞍滑雪 2027
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:prep-boardbag@oze2027.trip
+DTSTAMP:20261225T000000Z
+SEQUENCE:2026122502
+DTSTART:20270105T120000Z
+DTEND:20270105T123000Z
+SUMMARY:✉️ 寄信給長榮再確認：雪板袋不會額外收費
+DESCRIPTION:【台灣 1/5（二）20:00】\n\n出發前兩週寄，留時
+ 間等回信。\n\n寄給長榮，不是紐航。紐航回過信：這班
+ 報到在長榮，請問長榮。\n\n信裡寫清楚：\n· 去程 NZ4932
+ （長榮 BR196 執飛），託運一個雪板袋\n· 板袋的長寬高
+ 和重量\n· 請對方明確回覆會不會加收費用\n\n回信截圖
+ 存手機，報到時可以給櫃檯看。
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:寄信給長榮再確認：雪板袋不會額外收費
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prep-group@oze2027.trip
+DTSTAMP:20261225T000000Z
+SEQUENCE:2026122502
+DTSTART:20270111T120000Z
+DTEND:20270111T123000Z
+SUMMARY:💬 問主揪：去不去、巴士、旅館訂金
+DESCRIPTION:【台灣 1/11（一）20:00】\n\n明天 1/12 是 ロッジ岩
+ 鞍やまと 免費取消的最後一天。1/13 起收住宿費的 30%，
+ 沒雪也照收。\n\n今晚問到這四件事：\n· 確定去尾瀬岩
+ 鞍，還是換雪場\n· 去程（1/20 早上）和回程（1/23）巴士
+ 的上車點、時間\n· 旅館訂金匯了沒（5 人 × 3 晚，滿 10 
+ 就要先匯，入帳才算訂到）\n· 訂的方案含哪幾餐\n\n要
+ 取消或改人數，請主揪在 1/12 台灣時間 20:00 前打 0278-58-7
+ 474，旅館不收 email。連住 3 晚以上可能另有規定，以主
+ 揪手上的為準。\n\n🔗 官網：https://oze-yamato.com/%e5%ae%bf%e6
+ %b3%8a%e4%ba%88%e7%b4%84%e3%81%ae%e3%82%ad%e3%83%a3%e3%83%b3%e3%82%bb%e3%8
+ 3%ab%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/
+URL:https://oze-yamato.com/%e5%ae%bf%e6%b3%8a%e4%ba%88%e7%b4%84%e3%81%ae%e3
+ %82%ad%e3%83%a3%e3%83%b3%e3%82%bb%e3%83%ab%e3%81%ab%e3%81%a4%e3%81%84%e3%8
+ 1%a6/
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:問主揪：去不去、巴士、旅館訂金
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prep-insurance@oze2027.trip
+DTSTAMP:20261225T000000Z
+SEQUENCE:2026122502
+DTSTART:20270112T120000Z
+DTEND:20270112T124500Z
+SUMMARY:🛡️ 買保險（要保得到滑雪）
+DESCRIPTION:【台灣 1/12（二）20:00】\n\n出發前一週。\n\n挑保
+ 單先看這三項有沒有保：\n· 滑雪受傷\n· 救援和醫療運
+ 送\n· 海外突發疾病\n\n買好後把保單和海外急難電話存
+ 到手機，離線也能看。
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:買保險（要保得到滑雪）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prep-eva@oze2027.trip
+DTSTAMP:20261225T000000Z
+SEQUENCE:2026122502
+DTSTART:20270117T020000Z
+DTEND:20270117T022000Z
+SUMMARY:📞 打給長榮備註雪板袋（15:20 截止）
+DESCRIPTION:【台灣 1/17（日）10:00】\n\n最晚今天 15:20 前（起
+ 飛 48 小時前）。\n\n長榮客服 +886-2-25011999。用訂位代號
+ （見行程單）確認 NZ4932／BR196 的訂位，備註會託運一個
+ 板袋。
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:打給長榮備註雪板袋（15:20 截止）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prep-vjw@oze2027.trip
+DTSTAMP:20261225T000000Z
+SEQUENCE:2026122502
+DTSTART:20270117T120000Z
+DTEND:20270117T123000Z
+SUMMARY:📝 填 Visit Japan Web
+DESCRIPTION:【台灣 1/17（日）20:00】\n\n出發前兩天填好。\n\n
+ 先準備：\n· 護照\n· 去程航班 NZ4932（長榮 BR196 執飛）\n
+ · 第一晚住宿：Shinjuku Washington Hotel，東京都新宿区西新
+ 宿 3-2-9\n\n填完把 QR code 截圖存手機。\n\n🔗 官網：https:/
+ /www.vjw.digital.go.jp/
+URL:https://www.vjw.digital.go.jp/
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:填 Visit Japan Web
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prep-pack@oze2027.trip
+DTSTAMP:20261225T000000Z
+SEQUENCE:2026122502
+DTSTART:20270118T120000Z
+DTEND:20270118T130000Z
+SUMMARY:🎒 打包：垃圾袋、毛巾記得放進去
+DESCRIPTION:【台灣 1/18（一）20:00】\n\n已經有：腳繩、安全
+ 帽、板鎖。\n還沒帶：垃圾袋（回程裝濕的雪具）、毛巾
+ 和浴巾（旅館請客人自備，租得到但數量有限）。\n不帶
+ ：雪蠟、防水噴霧。能少帶就少帶。\n\n現金：兩趟接送
+ 的車資備剛好零錢，日圓帶夠住宿費和旅館晚餐（住宿
+ 刷卡要加 4%，晚餐通常另計）。\n\n順便看一次 GK13 訂位
+ 確認信：起飛 08:30 還是 09:15，航廈 T2 還是 T3。
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:打包：垃圾袋、毛巾記得放進去
+END:VALARM
+END:VEVENT
+END:VCALENDAR

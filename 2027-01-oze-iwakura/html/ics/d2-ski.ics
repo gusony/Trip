@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OZE2027//Trip Reminders//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:尾瀬岩鞍滑雪 2027
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:d2-ski@oze2027.trip
+DTSTAMP:20261225T000000Z
+SEQUENCE:2026122502
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270123
+SUMMARY:🏂 尾瀬岩鞍滑雪，住 ロッジ岩鞍やまと
+LOCATION:ロッジ岩鞍やまと
+DESCRIPTION:【1/20（三）起 3 天】\n\n1/20、1/21、1/22 住三晚，
+ 1/23 早上 09:00 前退房。\n\n· 08:00 起可以先到、寄行李，1
+ 1:00 起進房間\n· 先跟旅館拿「宿泊証明書」，再去現場
+ 買雪票，有折扣\n· 住宿費付日圓現金\n· 晚餐 17:30–18:3
+ 0 在旅館食堂點餐\n\n旅館電話 0278-58-7474。\n\n📍 地圖：h
+ ttps://www.google.com/maps/search/?api=1&query=%E3%83%AD%E3%83%83%E3%82%B8
+ %E5%B2%A9%E9%9E%8D%E3%82%84%E3%81%BE%E3%81%A8\n\n🔗 官網：https://oze
+ -yamato.com/
+URL:https://www.google.com/maps/search/?api=1&query=%E3%83%AD%E3%83%83%E3%8
+ 2%B8%E5%B2%A9%E9%9E%8D%E3%82%84%E3%81%BE%E3%81%A8
+END:VEVENT
+END:VCALENDAR

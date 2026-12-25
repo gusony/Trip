@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OZE2027//Trip Reminders//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:尾瀬岩鞍滑雪 2027
+X-WR-TIMEZONE:Asia/Tokyo
+BEGIN:VEVENT
+UID:prep-group@oze2027.trip
+DTSTAMP:20261225T000000Z
+SEQUENCE:2026122502
+DTSTART:20270111T120000Z
+DTEND:20270111T123000Z
+SUMMARY:💬 問主揪：去不去、巴士、旅館訂金
+DESCRIPTION:【台灣 1/11（一）20:00】\n\n明天 1/12 是 ロッジ岩
+ 鞍やまと 免費取消的最後一天。1/13 起收住宿費的 30%，
+ 沒雪也照收。\n\n今晚問到這四件事：\n· 確定去尾瀬岩
+ 鞍，還是換雪場\n· 去程（1/20 早上）和回程（1/23）巴士
+ 的上車點、時間\n· 旅館訂金匯了沒（5 人 × 3 晚，滿 10 
+ 就要先匯，入帳才算訂到）\n· 訂的方案含哪幾餐\n\n要
+ 取消或改人數，請主揪在 1/12 台灣時間 20:00 前打 0278-58-7
+ 474，旅館不收 email。連住 3 晚以上可能另有規定，以主
+ 揪手上的為準。\n\n🔗 官網：https://oze-yamato.com/%e5%ae%bf%e6
+ %b3%8a%e4%ba%88%e7%b4%84%e3%81%ae%e3%82%ad%e3%83%a3%e3%83%b3%e3%82%bb%e3%8
+ 3%ab%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/
+URL:https://oze-yamato.com/%e5%ae%bf%e6%b3%8a%e4%ba%88%e7%b4%84%e3%81%ae%e3
+ %82%ad%e3%83%a3%e3%83%b3%e3%82%bb%e3%83%ab%e3%81%ab%e3%81%a4%e3%81%84%e3%8
+ 1%a6/
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:問主揪：去不去、巴士、旅館訂金
+END:VALARM
+END:VEVENT
+END:VCALENDAR
